@@ -1,0 +1,69 @@
+{
+  "thread": "fincen_90day_window_no_goodcause",
+  "provision": "31 CFR 1010.930(d)(1)",
+  "generated": "2026-06-01",
+  "db": "02build/wb.db (frozen, opened mode=ro)",
+  "load_bearing_numbers": {
+    "sec_total_claimants": {
+      "value": 1162,
+      "sql": "SELECT COUNT(*) FROM sec_claimants;"
+    },
+    "sec_awarded": {
+      "value": 338,
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE outcome='awarded';"
+    },
+    "sec_denied": {
+      "value": 798,
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE outcome='denied';"
+    },
+    "sec_coded_denials": {
+      "value": 747,
+      "note": "denied rows with a non-null denial_category; denial_category NULL among denied = 51, so the taxonomy is a floor",
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE outcome='denied' AND denial_category IS NOT NULL;"
+    },
+    "sec_timeliness_denials": {
+      "value": 70,
+      "share_of_coded_denials": "9.4%",
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE denial_category='untimely';"
+    },
+    "sec_timeliness_explicit_90day_bar": {
+      "value": 27,
+      "note": "untimely denials whose reason text expressly invokes the 90-day deadline / Rule 21F-10(b) / 'ninety'",
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE denial_category='untimely' AND (denial_reason_text LIKE '%90-day%' OR denial_reason_text LIKE '%90 day%' OR denial_reason_text LIKE '%21F-10(b)%' OR denial_reason_text LIKE '%ninety%');"
+    },
+    "sec_timeliness_litigate_excuse": {
+      "value": 15,
+      "note": "untimely denials whose reason text discusses the discretionary excuse / extraordinary circumstances / 'beyond the claimant's control' / waiver",
+      "sql": "SELECT COUNT(*) FROM sec_claimants WHERE denial_category='untimely' AND (denial_reason_text LIKE '%extraordinary circumstance%' OR denial_reason_text LIKE '%beyond the claimant%' OR denial_reason_text LIKE '%excuse%' OR denial_reason_text LIKE '%waive%');"
+    },
+    "sec_timeliness_by_fy": {
+      "value": {"2014": 5, "2016": 5, "2017": 1, "2019": 1, "2020": 6, "2021": 7, "2022": 6, "2023": 10, "2024": 8, "2025": 9, "2026": 12},
+      "note": "persistent across 11 fiscal years and rising as the program matures",
+      "sql": "SELECT fiscal_year, COUNT(*) FROM sec_claimants WHERE denial_category='untimely' GROUP BY fiscal_year ORDER BY 1;"
+    },
+    "sec_other_coded_denial_grounds": {
+      "value": {"no_nexus": 530, "original_information_failed": 133, "untimely": 70, "voluntary_failed": 9, "frivolous_bar": 5},
+      "note": "no_nexus and original_information_failed are MERITS failures (the tip did not qualify); untimely is a pure procedural forfeiture of an otherwise-potentially-valid claim",
+      "sql": "SELECT denial_category, COUNT(*) FROM sec_claimants WHERE outcome='denied' GROUP BY denial_category;"
+    }
+  },
+  "primary_source_quotes_from_db_orders": {
+    "note": "These are quoted from SEC Commission whistleblower-award orders ingested into sec_claimants.denial_reason_text — themselves primary documents.",
+    "claimant_3074_FY2014": "Claimant attempts to demonstrate the presence of extraordinary circumstances that caused the late-filed WB-APPs. Claimant's response centers on one critical argument: [Redacted] was not aware of the whistleblower award program prior to the expiration of the 90-day filing deadline.",
+    "claimant_2828_FY2020": "untimely, as it was submitted after the 90-day deadline for submitting award claims for the Covered Action. See Rule 21F-10(b).",
+    "claimant_2882_FY2020": "untimely claimant to show that 'the reason for the failure to timely file was beyond the claimant's control.' Further, we have identified 'attorney misconduct or serious illness' ... as ... the 'demanding showing' that an applicant must make before we will consider exercising our discretionary authority to excuse an untimely filing.",
+    "claimant_2944_FY2019": "Claimant 1 does not dispute that Claimant 1's award application was filed after the deadline, but appears to request that the Commission waive that procedural defect based upon extraordinary circumstances."
+  },
+  "fincen_nprm_verbatim": {
+    "d1_timing": "A whistleblower must submit an application for an award based on a covered action to FinCEN no later than ninety (90) calendar days after the relevant notice of covered action was first published on a Department of the Treasury website. A whistleblower must submit an application for an award based on a related action to FinCEN no later than one hundred and eighty (180) calendar days after either the date on which the relevant notice of covered action was first published on a Department of the Treasury website, or the successful enforcement of that related action, whichever comes later.",
+    "source": "NPRM 91 FR 16328, codified 31 CFR 1010.930(d)(1); local PDF p.95 (FR printed p.16378-79)",
+    "conversion_3pct": "the individuals who submitted approximately three (3) percent of original tips later submitted an application for an award.",
+    "conversion_source": "NPRM local PDF p.58 (FR printed p.16352)"
+  },
+  "pending_workflow_verification": [
+    "17 CFR 240.21F-8(a) verbatim waiver sentence",
+    "citable SEC order release number for the excuse standard",
+    "CFTC 17 CFR 165.7 deadline + any waiver authority",
+    "NPRM (d) discussion verbatim monitor-burden / no-notice language + RFC #6 / #7 verbatim"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "fincen_irs_mandatory_vs_discretionary",
+  "cfr_section": "31 CFR 1010.930(g)(1) + (e)(3)(i)/(iv)",
+  "rfc_number": "§IV #9, #8",
+  "db": {
+    "path": "02build/wb.db",
+    "access": "read-only (file:...?mode=ro) — FROZEN",
+    "table": "irs_annual_stats",
+    "core_sql": "SELECT fiscal_year, awards_a_count, awards_a_dollars, proceeds_a, awards_b_count, awards_b_dollars, proceeds_b, total_awards_paid_count, total_awards_paid_dollars, total_proceeds FROM irs_annual_stats ORDER BY fiscal_year",
+    "derived_csv": "data/irs_a_vs_b_per_claimant.csv (via src/irs_a_vs_b.py)",
+    "dollar_split_years": "FY2021-2024 only (4 rows)",
+    "count_years": "FY2017-2024 (8 rows)",
+    "totals_only_years": "FY2015-2016"
+  },
+  "per_fy": [
+    {"fy": 2021, "a_count": 159, "a_dollars": 8846179, "a_proceeds": 129956034, "a_per_payment": 55636, "b_count": 20, "b_dollars": 27298747, "b_proceeds": 115347612, "b_per_payment": 1364937, "ratio_b_over_a": 24.5, "a_count_share_pct": 88.8, "a_dollar_share_pct": 24.5, "a_realization_pct": 6.8, "b_realization_pct": 23.7, "size_component_x": 7.1, "rate_component_x": 3.48},
+    {"fy": 2022, "a_count": 106, "a_dollars": 3317728, "a_proceeds": 19994543, "a_per_payment": 31299, "b_count": 26, "b_dollars": 34433050, "b_proceeds": 152711393, "b_per_payment": 1324348, "ratio_b_over_a": 42.3, "a_count_share_pct": 80.3, "a_dollar_share_pct": 8.8, "a_realization_pct": 16.6, "b_realization_pct": 22.5, "size_component_x": 31.1, "rate_component_x": 1.36},
+    {"fy": 2023, "a_count": 100, "a_dollars": 2188289, "a_proceeds": 11673257, "a_per_payment": 21883, "b_count": 21, "b_dollars": 86600315, "b_proceeds": 326286730, "b_per_payment": 4123825, "ratio_b_over_a": 188.4, "a_count_share_pct": 82.6, "a_dollar_share_pct": 2.5, "a_realization_pct": 18.7, "b_realization_pct": 26.5, "size_component_x": 133.1, "rate_component_x": 1.42},
+    {"fy": 2024, "a_count": 84, "a_dollars": 3000858, "a_proceeds": 17217364, "a_per_payment": 35724, "b_count": 21, "b_dollars": 120451124, "b_proceeds": 457459645, "b_per_payment": 5735768, "ratio_b_over_a": 160.6, "a_count_share_pct": 80.0, "a_dollar_share_pct": 2.4, "a_realization_pct": 17.4, "b_realization_pct": 26.3, "size_component_x": 106.3, "rate_component_x": 1.51}
+  ],
+  "count_series_a_share_pct": {"2017": 88.8, "2018": 85.7, "2019": 86.7, "2020": 82.2, "2021": 88.8, "2022": 80.3, "2023": 82.6, "2024": 80.0},
+  "headline": {
+    "fy": 2024,
+    "a_track_per_payment_usd": 35724,
+    "b_track_per_payment_usd": 5735768,
+    "ratio_b_over_a": 160.6,
+    "a_share_of_awardees_pct": 80.0,
+    "a_share_of_dollars_pct": 2.4,
+    "size_rate_decomposition": "160.6x = 106.3x (mechanical case size) x 1.51x (discretionary realization rate)",
+    "irs_own_words": "In FY 2024, while only 20% of the number of award payments made involved IRC section 7623(b) claims, the IRC section 7623(b) claims comprised over 97% of the award amount paid."
+  },
+  "primary_source_verification": {
+    "source": "IRS Publication 5241, Whistleblower Office Annual Report FY2024, Table 1 (Amounts Collected and Awards Under IRC section 7623, FY 2024)",
+    "url": "https://www.irs.gov/pub/irs-pdf/p5241.pdf",
+    "local_copy": "data/p5241_FY2024_verified.pdf (Table 1 on extracted page index 16)",
+    "table1": {
+      "number_of_awards": {"7623a": 84, "7623b": 21, "total": 105},
+      "dollar_amount_of_awards_paid": {"7623a": 3000858, "7623b": 120451124, "total": 123451982},
+      "proceeds_collected_for_awards_paid": {"7623a": 17217364, "7623b": 457459645, "total": 474677009},
+      "awards_pct_of_proceeds": {"7623a": 17.4, "7623b": 26.3, "total": 26.0}
+    },
+    "db_match": "byte-for-byte; DB total_proceeds = 474677009",
+    "webfetch_note": "WebFetch of the live URL could not parse the image-heavy PDF; verification rests on the local PDF text layer, which is the genuine Pub 5241 and quotes the report's own 20%/97% sentence."
+  },
+  "anchor_verifications": [
+    {"claim": "FinCEN (e)(3)(i) 'FinCEN WILL make an award ... 10-30%' mandatory-once-eligible", "status": "confirmed", "source": "nprm_section_index.md line 98 (VERIFIED index)"},
+    {"claim": "FinCEN (e)(3)(iv) rebuttable presumption of MAX 30% where 30% of collected sanctions <= $15,000,000", "status": "confirmed", "source": "nprm_section_index.md line 101 (VERIFIED index)"},
+    {"claim": "FinCEN (g)(1) amount NOT appealable; whether/to-whom reviewable (Court of Appeals, 30 days)", "status": "confirmed", "source": "nprm_section_index.md lines 130, 133 (VERIFIED index)"},
+    {"claim": "FinCEN amount carve-out is statutorily IDENTICAL to SEC (NOT narrower) — 31 U.S.C. 5323(f)(2)(A) and 15 U.S.C. 78u-6(f) both carve out 'amount ... if made in accordance with subsection (b)'", "status": "confirmed", "source": "15 U.S.C. 78u-6(f) re-verified via Cornell LII this run; SEC amount NOT appealable in-range"},
+    {"claim": "CFTC amount IS judicially reviewable (APA §706) — 'in what amount ... may be appealed'", "status": "confirmed", "source": "17 CFR 165.13(a) + 7 U.S.C. 26(f), Cornell LII"},
+    {"claim": "26 U.S.C. 7623(a) discretionary 'authorized to pay such sums as he deems necessary'; (b)(1) mandatory 'shall ... at least 15 but not more than 30 percent'; (b)(5) thresholds >$2M dispute & >$200K income", "status": "confirmed", "source": "26 U.S.C. 7623, Cornell LII. NUANCE: (a)'s <=15% cap is regulatory (Treas. Reg. 301.7623), NOT statutory"},
+    {"claim": "SEC 21F-6(c) $5M rebuttable max-presumption reaching ~75% of awardees; FinCEN $15M = 3x analog", "status": "confirmed (with caveat)", "source": "FinCEN $15M confirmed (nprm_section_index.md line 112); SEC $5M primary-verified vs 17 CFR 240.21F-6(c); the ~75% awardee figure is the SEC's own 'vast majority (in number)' gloss and is not load-bearing"}
+  ],
+  "caveats": {
+    "descriptive_not_causal": true,
+    "predominantly_mechanical": "size x rate decomposition: on a log-share basis ~92% of the FY2024 multiplier (106.3x of 160.6x) is statutory case-size routing; the discretionary signal is the ~1.5x realization-rate component",
+    "small_n_dollars": "only 4 FYs (2021-2024) have the (a)/(b) dollar split; single-year multipliers volatile (b rests on ~21 awardees); robust claim is >10x floor + direction, not precise multiplier",
+    "per_payment_not_per_person": "counts are award PAYMENTS; ~89% of FY2024 (b) dollars were early 'disaggregated' partials; 475 claim-numbers underlie 21 FY2024 (b) awards",
+    "verify_items": ["SEC 21F-6(c) $5M/~75% (the $5M is primary-verified vs 17 CFR 240.21F-6(c); the ~75% gloss is not load-bearing)", "FY2021-2023 per-FY dollars all primary-verified against their own Pub 5241 reports"]
+  },
+  "verdicts": {
+    "claim1_160x_per_award": "core holds; framed as per-award-payment + order-of-magnitude",
+    "claim2_robust_gt10x_every_year": "holds",
+    "claim3_narrower_than_both_sec_and_cftc": "does not hold (identical to SEC; narrower than CFTC only); the comment uses the single-comparator CFTC framing",
+    "claim4_partly_mechanical_descriptive": "holds (predominantly mechanical)"
+  }
+}

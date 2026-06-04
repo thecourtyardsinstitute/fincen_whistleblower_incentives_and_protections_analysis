@@ -1,0 +1,107 @@
+{
+  "thread": "fincen_appeal_record_exclusions",
+  "type": "comment",
+  "cfr_section": "1010.930(g)(2)/(g)(3)",
+  "rfc_number": "§IV #11 (record adequacy) + catch-all",
+  "evidence_nature": "DESCRIPTIVE cross-program legal-design comparison (IRS 7623(b) record litigation vs FinCEN proposed 1010.930(g)); NOT causal. Small-N (8 on-point IRS opinions of 46).",
+  "db_role": "characterizer; wb.db opened read-only / not modified. The 'data' is the IRS legal-issue extraction set, not wb.db tables.",
+
+  "nprm_defect": {
+    "g2_record_scope": "Appellate administrative record = FinCEN final determination + public NoCA + appellant's own tips/applications + preliminary determination + appellant's response + 'other materials FinCEN considered.'",
+    "g3_exclusions": [
+      "pre-decisional / internal deliberative materials",
+      "classified materials",
+      "law-enforcement-sensitive materials",
+      "BSA-reported materials",
+      "otherwise-privileged materials",
+      "materials of OTHER claimants on the same NoCA",
+      "documents held with or solely in the possession of OTHER government agencies (e.g., OFAC info not shared with FinCEN) -- the load-bearing clause"
+    ],
+    "g1_routing": "Final determination appealable to U.S. Court of Appeals within 30 days; award AMOUNT excluded from review.",
+    "definitions_linking_to_other_agencies": "(a)(3) covered action reaches Treasury and DOJ actions; (a)(11) 'Treasury' = FinCEN AND OFAC.",
+    "dispositive_finding": "(c)(4)(ii)(A)/(B) 'led to the successful enforcement' / 'significantly contributed' -- the eligibility finding most needs contesting.",
+    "harm_mechanism": "For the sanctions + blended AML/sanctions class, (c)(4) contribution facts sit in OFAC/DOJ files; (g)(3) bars them from the reviewing court by category; FinCEN's curated record gets the presumption of regularity; the central liability finding becomes effectively unreviewable.",
+    "honest_scope": "Framed as a STRUCTURAL CATEGORY (every sanctions action + every blended resolution), NOT an observed 'often' frequency (zero awards/appeals exist). Counter-case: pure FinCEN-held BSA actions keep dispositive material in FinCEN's file; (g)(3) does not bite there.",
+    "index_tag": "MAJOR (verified nprm_section_index.md §1010.930(g))"
+  },
+
+  "irs_comparator_counts": {
+    "total_irs_opinions_in_augmentation": 46,
+    "scope_standard_of_review": 5,
+    "abuse_of_discretion_merits": 3,
+    "on_point_total": 8,
+    "opinions_citing_6103": "5 of the 8 (every WB win came under a §6103 protective order)",
+    "source": "IRS legal-issue extraction set (direct read counts); on-point opinions individually anchored to T.C. reporter cites in irs_opinions[]"
+  },
+
+  "irs_opinions": [
+    {"id": "10683-13W", "cite": "145 T.C. No. 8 (2015)", "code": "scope_standard_of_review", "outcome": "procedural_win", "cites_6103": true,
+     "holding": "R cannot unilaterally decide what constitutes that record, and R's response indicates that the purported record is incomplete; motion to compel granted (subject to §6103 protective order).",
+     "verify_status": "verbatim from opinion text; full text read"},
+    {"id": "11099-13W", "cite": "147 T.C. No. 3 (2016)", "code": "scope_standard_of_review", "outcome": "procedural_win", "cites_6103": true,
+     "holding": "R has failed to carry his burden of showing that the documents need not be produced; motion to compel granted.",
+     "verify_status": "verbatim from opinion text; full text read"},
+    {"id": "Kasper", "cite": "150 T.C. No. 2 (2018)", "code": "scope_standard_of_review", "outcome": "doctrine",
+     "holding": "§7623(b)(4) review is abuse-of-discretion on the administrative record (no de novo); Commissioner cannot unilaterally decide what constitutes an administrative record.",
+     "verify_status": "VERIFIED independently (Tax Notes / twlfusa.com)"},
+    {"id": "769-16W", "cite": "159 T.C. No. 2 (2022)", "code": "scope_standard_of_review", "outcome": "remanded",
+     "holding": "The Court has discretion to remand P's claims to the WBO for further consideration without retaining jurisdiction -- a completion cure FinCEN's COA-only path lacks.",
+     "verify_status": "verbatim from opinion text; full text read"},
+    {"id": "972-17W", "cite": "159 T.C. No. 1 (2022)", "code": "scope_standard_of_review", "outcome": "doctrine", "cites_6103": true,
+     "holding": "I.R.C. §6103(h)(4)(A) authorizes R to submit the unredacted administrative record to the Court in camera; the privacy statute may NOT withhold the record FROM the reviewing court.",
+     "verify_status": "VERIFIED independently (Freeman Law / Tax Notes / TaxAdviser); 109 §6103 hits in opinion text"},
+    {"id": "Van Bemmelen (19787-18W)", "cite": "155 T.C. No. 4 (2020)", "code": "scope_standard_of_review", "outcome": "denied",
+     "holding": "Record designation presumed correct absent a substantial showing made with clear evidence; WBO's choice not to seek more is immune from judicial review. NOTE: petitioner MET the showing and supplemented the record (2012 submission), then lost on merits -- hard but not insurmountable.",
+     "verify_status": "VERIFIED (Leagle/CourtListener/Tax Notes) + verbatim from opinion text"},
+    {"id": "Berenblatt (7208-17W)", "cite": "160 T.C. No. 14 (2023)", "code": "scope_standard_of_review", "outcome": "mixed", "cites_6103": true,
+     "holding": "R's designation of the administrative record enjoys a presumption of correctness absent clear evidence to the contrary; completion-discovery only on a significant showing of bad faith OR an incomplete record (disjunctive); most motions to compel denied.",
+     "verify_status": "verbatim from opinion text"},
+    {"id": "Rogers (17985-19W)", "cite": "157 T.C. No. 3 (2021)", "code": "abuse_of_discretion_merits", "outcome": "mixed/reversal", "cites_6103": true,
+     "holding": "Neither the letter alone nor the letter coupled with the administrative record provides a coherent account of the WBO's determination... constitutes an abuse of discretion and cannot be upheld -- review bites ONLY when the record is complete enough to test the rationale.",
+     "verify_status": "verbatim from opinion text (brieflytaxing.com corroboration)"},
+    {"id": "Alber (4817-19W)", "cite": "T.C. Memo. 2020-20", "code": "abuse_of_discretion_merits", "outcome": "denied",
+     "holding": "The WBO did not abuse its discretion in summarily rejecting P's claim.",
+     "verify_status": "verbatim from opinion text"},
+    {"id": "8391-18W", "cite": "161 T.C. No. 5 (2023)", "code": "abuse_of_discretion_merits", "outcome": "denied", "cites_6103": true,
+     "holding": "The WBO did not abuse its discretion; also §7623(b) provides no interest on a mandatory award.",
+     "verify_status": "verbatim from opinion text"}
+  ],
+
+  "anchor_verifications": [
+    {"claim": "31 CFR 1010.930(g)(3) excludes BSA-reported, other-claimant, and other-agency-held documents from the appeal record", "status": "confirmed", "source": "NPRM PDF 91 FR 16328 p.103 (codified (g)(3)) + p.45 disc.; nprm_section_index.md §1010.930(g)"},
+    {"claim": "FinCEN's discussion confirms 'any information that OFAC did not share with FinCEN would not be a part of the record on appeal'", "status": "confirmed", "source": "NPRM PDF 91 FR 16328 p.45 (§III.G), verbatim; nprm_section_index.md §1010.930(g)"},
+    {"claim": "(g)(1) final determination appealable to Court of Appeals within 30 days except award amount", "status": "confirmed", "source": "NPRM PDF 91 FR 16328 p.102 (codified (g)(1)) + p.44-45 disc.; nprm_section_index.md §1010.930(g)"},
+    {"claim": "IRS Tax Court WB review is abuse-of-discretion on the record, but IRS 'cannot unilaterally decide what constitutes an administrative record'", "status": "confirmed", "source": "Kasper v. Commissioner 150 T.C. No. 2 (2018); reaffirmed 10683-13W 145 T.C. No. 8"},
+    {"claim": "WB can supplement the IRS administrative record on a substantial showing with clear evidence (record not fixed by agency fiat)", "status": "confirmed", "source": "Van Bemmelen 155 T.C. No. 4 (2020); augmentation 19787-18W verbatim"},
+    {"claim": "§6103(h)(4)(A) authorizes in-camera submission of the UNREDACTED record; privacy statute cannot withhold the record from the court", "status": "confirmed", "source": "Whistleblower 972-17W 159 T.C. No. 1 (2022); Freeman Law + Tax Notes; augmentation verbatim"},
+    {"claim": "An incoherent/un-reasoned WBO determination is an abuse of discretion that cannot be upheld", "status": "confirmed", "source": "Rogers 157 T.C. No. 3 (2021); augmentation 17985-19W verbatim"},
+    {"claim": "Of 46 IRS WB opinions, 5 scope_standard_of_review and 3 abuse_of_discretion_merits", "status": "confirmed", "source": "IRS legal-issue extraction set, direct count -- DESCRIPTIVE"},
+    {"claim": "SEC issues appealable reasoned denial orders (21F / 17 CFR 240.21F-13); amount in-range unappealable per 15 U.S.C. 78u-6(f)", "status": "partial", "source": "nprm_section_index.md + context/schema/sec.md; not independently re-fetched vs primary statute/CFR"},
+    {"claim": "FinCEN cannot enforce U.S. sanctions; 3 of 4 covered statutes (IEEPA/TWEA/Kingpin) enforced by OFAC/DOJ", "status": "partial", "source": "Mayer Brown 2026-04 + FinCEN program design; not independently re-fetched vs primary"},
+    {"claim": "FinCEN-held high-dollar BSA counter-cases (TD Bank ~$1.3B, Capital One ~$390M, USAA ~$140M); OFAC annual penalties ~$42-49M", "status": "partial", "source": "press/agency-report sourced; not independently re-fetched vs primary press/agency reports"}
+  ],
+
+  "argument_robustness": {
+    "A1_often_turns_on_OFAC_DOJ": "weakened -- reframed to STRUCTURAL CATEGORY (sanctions + blended), dropped 'often' frequency",
+    "A2_IRS_comparator_validity": "holds -- split: valid same-standard comparator for FinCEN's OWN-file exclusions; rule-design argument for the other-agency carve-out (APA completion would not cure it)",
+    "A3_g3_worse_than_presumption": "holds -- difference in KIND (categorical rule vs rebuttable factual presumption) + loss of remand/in-camera backstops",
+    "A4_6103_solves_all_exclusions": "weakened -- category-split: LE-sensitive + OFAC-held curable; classified/state-secrets NOT (absolute privilege) -> de-novo/remand for that slice"
+  },
+
+  "proposed_fix": {
+    "a": "Bar FinCEN from deeming the record complete where the (c)(4) finding rests on other-agency facts; require inclusion under §6103/sealed protective order, OR de-novo/remand if truly withheld.",
+    "b": "Add an express remand-for-completion mechanism (cf. 769-16W).",
+    "c": "Place the burden of proving record completeness on FinCEN once the WB makes a substantial showing of omission (invert the Van Bemmelen/Berenblatt presumption).",
+    "category_split": "§6103 template transfers to LE-sensitive (qualified) + OFAC/other-agency-held (custody carve-out, often public); BSA-reported middle ground; classified/state-secrets needs de-novo/remand (absolute privilege, no §6103(h)(4)(A) analog)."
+  },
+
+  "caveats": [
+    "DESCRIPTIVE cross-program legal-design comparison, not causal.",
+    "Small N: 8 on-point of 46 IRS opinions.",
+    "Program mismatch: IRS Tax Court (7623(b)(4) / Treas. Reg. 301.7623-3(e)) vs FinCEN U.S. Court of Appeals -- transferability is in the legal dynamic, not a 1:1 procedural map.",
+    "(g)(3) other-agency exclusion is NOVEL vs IRS (IRS fights over the IRS's own file) -- analogy, not identical precedent.",
+    "T.C. reporter pages from opinion-text extractions, not all re-verified vs primary court orders; Kasper/Van Bemmelen/972-17W independently verified.",
+    "SEC comparator + FinCEN enforcement-authority + penalty-dollar figures are index/press-sourced, not independently re-fetched vs primary.",
+    "wb.db not modified (read-only thread). Anchored to nprm_section_index.md."
+  ]
+}

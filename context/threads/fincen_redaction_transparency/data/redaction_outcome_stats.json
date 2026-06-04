@@ -1,0 +1,53 @@
+{
+  "sec_field_redaction_by_outcome": {
+    "null": {
+      "n": 16,
+      "award_pct_redacted": 1,
+      "award_dollar_redacted": 0,
+      "pct_redacted_share": 0.0625
+    },
+    "awarded": {
+      "n": 338,
+      "award_pct_redacted": 246,
+      "award_dollar_redacted": 3,
+      "pct_redacted_share": 0.7278
+    },
+    "barred": {
+      "n": 10,
+      "award_pct_redacted": 1,
+      "award_dollar_redacted": 0,
+      "pct_redacted_share": 0.1
+    },
+    "denied": {
+      "n": 798,
+      "award_pct_redacted": 6,
+      "award_dollar_redacted": 4,
+      "pct_redacted_share": 0.0075
+    }
+  },
+  "cftc_redaction_intensity_by_award_status": {
+    "award_orders": {
+      "label": "has >=1 award",
+      "n_orders": 53,
+      "median_redactions": 19,
+      "median_redactions_per_page": 5.5,
+      "median_redactions_per_1k_char": 3.699,
+      "median_pages": 4
+    },
+    "deny_only_orders": {
+      "label": "no awards",
+      "n_orders": 95,
+      "median_redactions": 6,
+      "median_redactions_per_page": 2.0,
+      "median_redactions_per_1k_char": 1.363,
+      "median_pages": 3
+    },
+    "ratio_per_page": 2.75
+  },
+  "_caveats": {
+    "redactions_table_scope": "CFTC-only; 0 SEC rows; redaction_type all 'text_placeholder'",
+    "inferred_field": "100% NULL \u2014 table does NOT classify what was redacted (the augmentation TODO)",
+    "causality": "DESCRIPTIVE correlation only; redaction count is a proxy for severity, not a field-level census",
+    "sec_pct_redacted": "mechanically conditional on being awarded (denials have no % to redact)"
+  }
+}

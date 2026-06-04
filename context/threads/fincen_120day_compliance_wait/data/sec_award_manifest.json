@@ -1,0 +1,8917 @@
+[
+ {
+  "source_id": "2026-11",
+  "txt_file": "2026-11.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\2026-11.pdf",
+  "doc_type": "award_single",
+  "char_count": 2047,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1990,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "2026-12",
+  "txt_file": "2026-12.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\2026-12.pdf",
+  "doc_type": "award_single",
+  "char_count": 2690,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1989,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.1,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "2026-13",
+  "txt_file": "2026-13.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\2026-13.pdf",
+  "doc_type": "award_single",
+  "char_count": 4558,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1988,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.2,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "2026-14",
+  "txt_file": "2026-14.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\2026-14.pdf",
+  "doc_type": "award_single",
+  "char_count": 2140,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1987,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100025",
+  "txt_file": "34-100025.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100025.pdf",
+  "doc_type": "award_single",
+  "char_count": 3265,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2254,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100068_0",
+  "txt_file": "34-100068_0.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100068_0.pdf",
+  "doc_type": "award_single",
+  "char_count": 2936,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2253,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100252",
+  "txt_file": "34-100252.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100252.pdf",
+  "doc_type": "mixed",
+  "char_count": 26607,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2248,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 3400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100259",
+  "txt_file": "34-100259.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100259.pdf",
+  "doc_type": "mixed",
+  "char_count": 9489,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2246,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-100262",
+  "txt_file": "34-100262.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100262.pdf",
+  "doc_type": "award_single",
+  "char_count": 3947,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2245,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100263",
+  "txt_file": "34-100263.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100263.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 27403,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2244,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100309",
+  "txt_file": "34-100309.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100309.pdf",
+  "doc_type": "award_single",
+  "char_count": 1975,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2243,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100358",
+  "txt_file": "34-100358.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100358.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3606,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2241,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100385",
+  "txt_file": "34-100385.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100385.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 2330,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2240,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-100392",
+  "txt_file": "34-100392.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100392.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 10939,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2239,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-100543",
+  "txt_file": "34-100543.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100543.pdf",
+  "doc_type": "award_single",
+  "char_count": 12705,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2226,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 37000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100605",
+  "txt_file": "34-100605.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100605.pdf",
+  "doc_type": "mixed",
+  "char_count": 12078,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2225,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 1
+    },
+    "award_dollar": 37000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100648",
+  "txt_file": "34-100648.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100648.pdf",
+  "doc_type": "award_single",
+  "char_count": 3126,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2222,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100809",
+  "txt_file": "34-100809.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100809.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 13538,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2211,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 82000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-100812",
+  "txt_file": "34-100812.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100812.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4457,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2212,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-100818",
+  "txt_file": "34-100818.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-100818.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 5891,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2208,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-101211",
+  "txt_file": "34-101211.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-101211.pdf",
+  "doc_type": "award_single",
+  "char_count": 2070,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2205,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-101222",
+  "txt_file": "34-101222.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-101222.pdf",
+  "doc_type": "award_single",
+  "char_count": 2133,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2203,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-101280",
+  "txt_file": "34-101280.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-101280.pdf",
+  "doc_type": "mixed",
+  "char_count": 27455,
+  "n_awarded": 3,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2199,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2200,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2201,
+    "label": "Claimant 4",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 2",
+   "Claimant 3",
+   "Claimant 4",
+   "Claimant 5"
+  ]
+ },
+ {
+  "source_id": "34-101299",
+  "txt_file": "34-101299.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-101299.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3553,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2198,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 12000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-101721",
+  "txt_file": "34-101721.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-101721.pdf",
+  "doc_type": "award_single",
+  "char_count": 6093,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2190,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102023",
+  "txt_file": "34-102023.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102023.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 7185,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2185,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 1
+    },
+    "award_dollar": 6000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-102158",
+  "txt_file": "34-102158.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102158.pdf",
+  "doc_type": "award_single",
+  "char_count": 1893,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2179,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102339",
+  "txt_file": "34-102339.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102339.pdf",
+  "doc_type": "award_single",
+  "char_count": 2607,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2168,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 40000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102433",
+  "txt_file": "34-102433.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102433.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4902,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2166,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-102434",
+  "txt_file": "34-102434.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102434.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3882,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2165,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102512",
+  "txt_file": "34-102512.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102512.pdf",
+  "doc_type": "award_single",
+  "char_count": 3697,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2162,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 10.0,
+    "award_pct_high": 10.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102717",
+  "txt_file": "34-102717.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102717.pdf",
+  "doc_type": "mixed",
+  "char_count": 11139,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2160,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102746",
+  "txt_file": "34-102746.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102746.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 22168,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2158,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2159,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 780000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-102762",
+  "txt_file": "34-102762.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102762.pdf",
+  "doc_type": "award_single",
+  "char_count": 2351,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2156,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 900000.1,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-102896",
+  "txt_file": "34-102896.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-102896.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3787,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2152,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 1
+    },
+    "award_dollar": 6000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-103470_0",
+  "txt_file": "34-103470_0.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103470_0.pdf",
+  "doc_type": "award_single",
+  "char_count": 3634,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2100,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 5400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-103471",
+  "txt_file": "34-103471.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103471.pdf",
+  "doc_type": "award_single",
+  "char_count": 1897,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2099,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103472",
+  "txt_file": "34-103472.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103472.pdf",
+  "doc_type": "award_single",
+  "char_count": 4771,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2098,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103808",
+  "txt_file": "34-103808.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103808.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3985,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2077,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-103814",
+  "txt_file": "34-103814.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103814.pdf",
+  "doc_type": "award_single",
+  "char_count": 4221,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2073,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 350000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103817",
+  "txt_file": "34-103817.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103817.pdf",
+  "doc_type": "award_single",
+  "char_count": 3406,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2072,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103833",
+  "txt_file": "34-103833.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103833.pdf",
+  "doc_type": "award_single",
+  "char_count": 4274,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2071,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103856",
+  "txt_file": "34-103856.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103856.pdf",
+  "doc_type": "award_single",
+  "char_count": 3691,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2069,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-103876",
+  "txt_file": "34-103876.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-103876.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4682,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2068,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 58000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-104134",
+  "txt_file": "34-104134.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104134.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3185,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2052,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 130000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-104139",
+  "txt_file": "34-104139.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104139.pdf",
+  "doc_type": "mixed",
+  "char_count": 40783,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2046,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2047,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 773754.41,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-104142",
+  "txt_file": "34-104142.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104142.pdf",
+  "doc_type": "award_single",
+  "char_count": 2382,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2045,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 700000.1,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-104143",
+  "txt_file": "34-104143.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104143.pdf",
+  "doc_type": "award_single",
+  "char_count": 2502,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2043,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-104145",
+  "txt_file": "34-104145.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104145.pdf",
+  "doc_type": "award_single",
+  "char_count": 1854,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2044,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-104896",
+  "txt_file": "34-104896.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-104896.pdf",
+  "doc_type": "award_single",
+  "char_count": 5413,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2000,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 110000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-67698",
+  "txt_file": "34-67698.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-67698.pdf",
+  "doc_type": "award_single",
+  "char_count": 1917,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3095,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-70293",
+  "txt_file": "34-70293.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-70293.pdf",
+  "doc_type": "award_single",
+  "char_count": 2144,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3088,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-70554",
+  "txt_file": "34-70554.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-70554.pdf",
+  "doc_type": "award_single",
+  "char_count": 2682,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3087,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-70775",
+  "txt_file": "34-70775.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-70775.pdf",
+  "doc_type": "award_single",
+  "char_count": 3256,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3085,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-72301",
+  "txt_file": "34-72301.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-72301.pdf",
+  "doc_type": "award_single",
+  "char_count": 3370,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3077,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 15.0,
+    "award_pct_high": 15.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-72652",
+  "txt_file": "34-72652.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-72652.pdf",
+  "doc_type": "award_single",
+  "char_count": 2825,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3075,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-72727",
+  "txt_file": "34-72727.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-72727.pdf",
+  "doc_type": "award_single",
+  "char_count": 4693,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3073,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-72947",
+  "txt_file": "34-72947.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-72947.pdf",
+  "doc_type": "award_single",
+  "char_count": 10064,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3071,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 20.0,
+    "award_pct_high": 20.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-73174",
+  "txt_file": "34-73174.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-73174.pdf",
+  "doc_type": "award_single",
+  "char_count": 7842,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3070,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-74404",
+  "txt_file": "34-74404.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-74404.pdf",
+  "doc_type": "award_single",
+  "char_count": 3930,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3063,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-74826",
+  "txt_file": "34-74826.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-74826.pdf",
+  "doc_type": "award_single",
+  "char_count": 2891,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3060,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-75477",
+  "txt_file": "34-75477.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-75477.pdf",
+  "doc_type": "award_single",
+  "char_count": 3359,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3057,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 3000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-76000",
+  "txt_file": "34-76000.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-76000.pdf",
+  "doc_type": "award_single",
+  "char_count": 2470,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3042,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 11.0,
+    "award_pct_high": 11.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-76025",
+  "txt_file": "34-76025.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-76025.pdf",
+  "doc_type": "award_single",
+  "char_count": 2245,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3041,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-76338",
+  "txt_file": "34-76338.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-76338.pdf",
+  "doc_type": "award_single",
+  "char_count": 8158,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3039,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 325000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-76921",
+  "txt_file": "34-76921.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-76921.pdf",
+  "doc_type": "award_single",
+  "char_count": 8491,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3032,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-77322",
+  "txt_file": "34-77322.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-77322.pdf",
+  "doc_type": "award_single",
+  "char_count": 4233,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3028,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 130000.2,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-77530",
+  "txt_file": "34-77530.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-77530.pdf",
+  "doc_type": "mixed",
+  "char_count": 8447,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3021,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 3022,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 275000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-77833",
+  "txt_file": "34-77833.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-77833.pdf",
+  "doc_type": "award_single",
+  "char_count": 8153,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3018,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-77843",
+  "txt_file": "34-77843.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-77843.pdf",
+  "doc_type": "award_single",
+  "char_count": 2390,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3017,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-77873",
+  "txt_file": "34-77873.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-77873.pdf",
+  "doc_type": "award_single",
+  "char_count": 2626,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3016,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 450000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-78025",
+  "txt_file": "34-78025.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-78025.pdf",
+  "doc_type": "mixed",
+  "char_count": 9263,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3013,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 17000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-78719",
+  "txt_file": "34-78719.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-78719.pdf",
+  "doc_type": "award_single",
+  "char_count": 2910,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3008,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 22000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-78881",
+  "txt_file": "34-78881.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-78881.pdf",
+  "doc_type": "award_single",
+  "char_count": 2785,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3007,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-79464",
+  "txt_file": "34-79464.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-79464.pdf",
+  "doc_type": "mixed",
+  "char_count": 11166,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3001,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-79517",
+  "txt_file": "34-79517.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-79517.pdf",
+  "doc_type": "award_single",
+  "char_count": 2579,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 3000,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-79747",
+  "txt_file": "34-79747.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-79747.pdf",
+  "doc_type": "award_single",
+  "char_count": 4257,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2997,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 5500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-79853",
+  "txt_file": "34-79853.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-79853.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3467,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2995,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-80115",
+  "txt_file": "34-80115.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-80115.pdf",
+  "doc_type": "award_single",
+  "char_count": 2191,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2993,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 20.0,
+    "award_pct_high": 20.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-80521",
+  "txt_file": "34-80521.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-80521.pdf",
+  "doc_type": "award_single",
+  "char_count": 3300,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2992,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-80571",
+  "txt_file": "34-80571.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-80571.pdf",
+  "doc_type": "award_single",
+  "char_count": 2606,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2991,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-81857",
+  "txt_file": "34-81857.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-81857.pdf",
+  "doc_type": "award_single",
+  "char_count": 5365,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2978,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-82181",
+  "txt_file": "34-82181.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-82181.pdf",
+  "doc_type": "award_single",
+  "char_count": 50424,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2975,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 8000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-82214",
+  "txt_file": "34-82214.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-82214.pdf",
+  "doc_type": "award_single",
+  "char_count": 3939,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2974,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 4099999.9999999995,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-82897",
+  "txt_file": "34-82897.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-82897.pdf",
+  "doc_type": "award_single",
+  "char_count": 30683,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2970,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 33000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-82996",
+  "txt_file": "34-82996.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-82996.pdf",
+  "doc_type": "award_single",
+  "char_count": 6812,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2967,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-83037",
+  "txt_file": "34-83037.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-83037.pdf",
+  "doc_type": "award_single",
+  "char_count": 3255,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2966,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-84046",
+  "txt_file": "34-84046.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-84046.pdf",
+  "doc_type": "award_single",
+  "char_count": 46594,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2962,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 39000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-84125",
+  "txt_file": "34-84125.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-84125.pdf",
+  "doc_type": "award_single",
+  "char_count": 4025,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2961,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-84270",
+  "txt_file": "34-84270.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-84270.pdf",
+  "doc_type": "award_single",
+  "char_count": 2674,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2960,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-85412",
+  "txt_file": "34-85412.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-85412.pdf",
+  "doc_type": "mixed",
+  "char_count": 36331,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2943,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 13000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-85936",
+  "txt_file": "34-85936.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-85936.pdf",
+  "doc_type": "award_single",
+  "char_count": 9356,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2939,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 4500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-86010",
+  "txt_file": "34-86010.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-86010.pdf",
+  "doc_type": "award_single",
+  "char_count": 8718,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2937,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 3000000.2,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-86431",
+  "txt_file": "34-86431.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-86431.pdf",
+  "doc_type": "award_single",
+  "char_count": 3711,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2933,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-86803",
+  "txt_file": "34-86803.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-86803.pdf",
+  "doc_type": "award_single",
+  "char_count": 3359,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2928,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-87039",
+  "txt_file": "34-87039.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-87039.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3645,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2926,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 38000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-87544",
+  "txt_file": "34-87544.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-87544.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3613,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2919,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 260000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-88014",
+  "txt_file": "34-88014.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88014.pdf",
+  "doc_type": "award_single",
+  "char_count": 5389,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2889,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 45000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88015",
+  "txt_file": "34-88015.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88015.pdf",
+  "doc_type": "award_single",
+  "char_count": 4699,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2888,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 277000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88299",
+  "txt_file": "34-88299.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88299.pdf",
+  "doc_type": "award_single",
+  "char_count": 2787,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2884,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 7000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88449",
+  "txt_file": "34-88449.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88449.pdf",
+  "doc_type": "award_single",
+  "char_count": 3410,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2883,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88462",
+  "txt_file": "34-88462.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88462.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 5934,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2881,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 478000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88507",
+  "txt_file": "34-88507.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88507.pdf",
+  "doc_type": "award_single",
+  "char_count": 5112,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2879,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 450000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88547",
+  "txt_file": "34-88547.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88547.pdf",
+  "doc_type": "award_single",
+  "char_count": 3185,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2878,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88658",
+  "txt_file": "34-88658.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88658.pdf",
+  "doc_type": "award_single",
+  "char_count": 4275,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2877,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 27000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88687",
+  "txt_file": "34-88687.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88687.pdf",
+  "doc_type": "award_single",
+  "char_count": 7132,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2872,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88689",
+  "txt_file": "34-88689.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88689.pdf",
+  "doc_type": "award_single",
+  "char_count": 2833,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2873,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 5000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88759",
+  "txt_file": "34-88759.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88759.pdf",
+  "doc_type": "award_single",
+  "char_count": 3547,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2869,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 18000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-88803",
+  "txt_file": "34-88803.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-88803.pdf",
+  "doc_type": "award_single",
+  "char_count": 3895,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2868,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89002",
+  "txt_file": "34-89002.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89002.pdf",
+  "doc_type": "mixed",
+  "char_count": 14696,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2860,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-89102",
+  "txt_file": "34-89102.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89102.pdf",
+  "doc_type": "award_single",
+  "char_count": 3111,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2857,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89124",
+  "txt_file": "34-89124.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89124.pdf",
+  "doc_type": "award_single",
+  "char_count": 5394,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2850,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 125000.2,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89311",
+  "txt_file": "34-89311.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89311.pdf",
+  "doc_type": "award_single",
+  "char_count": 4056,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2843,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 3800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89354",
+  "txt_file": "34-89354.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89354.pdf",
+  "doc_type": "award_single",
+  "char_count": 3250,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2833,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": 20.0,
+    "award_pct_high": 20.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89355",
+  "txt_file": "34-89355.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89355.pdf",
+  "doc_type": "award_single",
+  "char_count": 2522,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2832,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89712",
+  "txt_file": "34-89712.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89712.pdf",
+  "doc_type": "award_single",
+  "char_count": 3557,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2819,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1250000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89721",
+  "txt_file": "34-89721.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89721.pdf",
+  "doc_type": "award_single",
+  "char_count": 4145,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2818,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-89780",
+  "txt_file": "34-89780.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89780.pdf",
+  "doc_type": "award_single",
+  "char_count": 3046,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2817,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 30000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89850",
+  "txt_file": "34-89850.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89850.pdf",
+  "doc_type": "award_single",
+  "char_count": 3031,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2811,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 10000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89912",
+  "txt_file": "34-89912.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89912.pdf",
+  "doc_type": "award_single",
+  "char_count": 4301,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2807,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 250000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-89929",
+  "txt_file": "34-89929.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89929.pdf",
+  "doc_type": "award_single",
+  "char_count": 3353,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2806,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89995",
+  "txt_file": "34-89995.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89995.pdf",
+  "doc_type": "award_single",
+  "char_count": 2998,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2804,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 750000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-89996",
+  "txt_file": "34-89996.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-89996.pdf",
+  "doc_type": "award_single",
+  "char_count": 5937,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2803,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-90021",
+  "txt_file": "34-90021.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90021.pdf",
+  "doc_type": "award_single",
+  "char_count": 3251,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2802,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90049",
+  "txt_file": "34-90049.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90049.pdf",
+  "doc_type": "award_single",
+  "char_count": 4070,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2798,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 22000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90054",
+  "txt_file": "34-90054.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90054.pdf",
+  "doc_type": "award_single",
+  "char_count": 3669,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2794,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-90057",
+  "txt_file": "34-90057.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90057.pdf",
+  "doc_type": "award_single",
+  "char_count": 9137,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2799,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90059",
+  "txt_file": "34-90059.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90059.pdf",
+  "doc_type": "award_single",
+  "char_count": 22745,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2795,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 2900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2797,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 3"
+  ]
+ },
+ {
+  "source_id": "34-90189",
+  "txt_file": "34-90189.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90189.pdf",
+  "doc_type": "award_single",
+  "char_count": 4018,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2787,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90284",
+  "txt_file": "34-90284.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90284.pdf",
+  "doc_type": "mixed",
+  "char_count": 17368,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2782,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 10000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 3"
+  ]
+ },
+ {
+  "source_id": "34-90317",
+  "txt_file": "34-90317.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90317.pdf",
+  "doc_type": "award_single",
+  "char_count": 3187,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2778,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 28000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90350",
+  "txt_file": "34-90350.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90350.pdf",
+  "doc_type": "award_single",
+  "char_count": 3139,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2777,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90351",
+  "txt_file": "34-90351.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90351.pdf",
+  "doc_type": "award_single",
+  "char_count": 2940,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2776,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90412",
+  "txt_file": "34-90412.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90412.pdf",
+  "doc_type": "award_single",
+  "char_count": 3183,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2770,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90460",
+  "txt_file": "34-90460.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90460.pdf",
+  "doc_type": "award_single",
+  "char_count": 2722,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2769,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90468",
+  "txt_file": "34-90468.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90468.pdf",
+  "doc_type": "award_single",
+  "char_count": 2472,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2768,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90506",
+  "txt_file": "34-90506.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90506.pdf",
+  "doc_type": "award_single",
+  "char_count": 2879,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2767,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90537",
+  "txt_file": "34-90537.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90537.pdf",
+  "doc_type": "award_single",
+  "char_count": 5233,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2764,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 6000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-90578",
+  "txt_file": "34-90578.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90578.pdf",
+  "doc_type": "award_single",
+  "char_count": 3146,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2763,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90580",
+  "txt_file": "34-90580.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90580.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 7293,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2762,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90582",
+  "txt_file": "34-90582.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90582.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3835,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2761,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-90656",
+  "txt_file": "34-90656.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90656.pdf",
+  "doc_type": "award_single",
+  "char_count": 3829,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2760,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90718",
+  "txt_file": "34-90718.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90718.pdf",
+  "doc_type": "award_single",
+  "char_count": 3448,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2757,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90720",
+  "txt_file": "34-90720.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90720.pdf",
+  "doc_type": "award_single",
+  "char_count": 3938,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2758,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 1200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90721",
+  "txt_file": "34-90721.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90721.pdf",
+  "doc_type": "award_single",
+  "char_count": 8815,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2756,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90767",
+  "txt_file": "34-90767.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90767.pdf",
+  "doc_type": "award_single",
+  "char_count": 2465,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2755,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90864",
+  "txt_file": "34-90864.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90864.pdf",
+  "doc_type": "award_single",
+  "char_count": 11190,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2753,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 170000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90866",
+  "txt_file": "34-90866.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90866.pdf",
+  "doc_type": "award_single",
+  "char_count": 1982,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2751,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90867",
+  "txt_file": "34-90867.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90867.pdf",
+  "doc_type": "award_single",
+  "char_count": 5292,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2754,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-90922",
+  "txt_file": "34-90922.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-90922.pdf",
+  "doc_type": "mixed",
+  "char_count": 10291,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2748,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-91163",
+  "txt_file": "34-91163.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91163.pdf",
+  "doc_type": "award_single",
+  "char_count": 2411,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2740,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91164",
+  "txt_file": "34-91164.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91164.pdf",
+  "doc_type": "award_single",
+  "char_count": 2188,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2739,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91183",
+  "txt_file": "34-91183.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91183.pdf",
+  "doc_type": "award_single",
+  "char_count": 4225,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2736,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 9200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91206",
+  "txt_file": "34-91206.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91206.pdf",
+  "doc_type": "award_single",
+  "char_count": 3861,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2735,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91207",
+  "txt_file": "34-91207.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91207.pdf",
+  "doc_type": "award_single",
+  "char_count": 3190,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2734,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91225",
+  "txt_file": "34-91225.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91225.pdf",
+  "doc_type": "award_single",
+  "char_count": 5414,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2733,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.3,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91253",
+  "txt_file": "34-91253.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91253.pdf",
+  "doc_type": "mixed",
+  "char_count": 13786,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2732,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 5000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-91280",
+  "txt_file": "34-91280.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91280.pdf",
+  "doc_type": "award_single",
+  "char_count": 2554,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2730,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91332",
+  "txt_file": "34-91332.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91332.pdf",
+  "doc_type": "award_single",
+  "char_count": 3374,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2728,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91426",
+  "txt_file": "34-91426.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91426.pdf",
+  "doc_type": "award_single",
+  "char_count": 6640,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2726,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91427",
+  "txt_file": "34-91427.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91427.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4281,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2725,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 20.0,
+    "award_pct_high": 20.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91520",
+  "txt_file": "34-91520.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91520.pdf",
+  "doc_type": "award_single",
+  "char_count": 2590,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2717,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91525",
+  "txt_file": "34-91525.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91525.pdf",
+  "doc_type": "award_single",
+  "char_count": 3303,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2716,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91649",
+  "txt_file": "34-91649.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91649.pdf",
+  "doc_type": "award_single",
+  "char_count": 4680,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2712,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 3200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91650",
+  "txt_file": "34-91650.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91650.pdf",
+  "doc_type": "award_single",
+  "char_count": 2019,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2711,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91651",
+  "txt_file": "34-91651.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91651.pdf",
+  "doc_type": "award_single",
+  "char_count": 5951,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2710,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91808",
+  "txt_file": "34-91808.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91808.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 9566,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2706,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 18000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91854",
+  "txt_file": "34-91854.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91854.pdf",
+  "doc_type": "mixed",
+  "char_count": 14504,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2704,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-91896",
+  "txt_file": "34-91896.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91896.pdf",
+  "doc_type": "award_single",
+  "char_count": 3819,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2703,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-91903",
+  "txt_file": "34-91903.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91903.pdf",
+  "doc_type": "mixed",
+  "char_count": 20082,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2696,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2697,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 4",
+   "Claimant 5"
+  ]
+ },
+ {
+  "source_id": "34-91933",
+  "txt_file": "34-91933.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-91933.pdf",
+  "doc_type": "award_single",
+  "char_count": 4438,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2693,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 28000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92037",
+  "txt_file": "34-92037.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92037.pdf",
+  "doc_type": "award_single",
+  "char_count": 6347,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2689,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92086",
+  "txt_file": "34-92086.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92086.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 7262,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2683,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 13000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92099",
+  "txt_file": "34-92099.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92099.pdf",
+  "doc_type": "award_single",
+  "char_count": 3671,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2682,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92100",
+  "txt_file": "34-92100.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92100.pdf",
+  "doc_type": "award_single",
+  "char_count": 3197,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2681,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92101",
+  "txt_file": "34-92101.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92101.pdf",
+  "doc_type": "award_single",
+  "char_count": 3531,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2680,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 10000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92102",
+  "txt_file": "34-92102.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92102.pdf",
+  "doc_type": "award_single",
+  "char_count": 3782,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2679,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 180000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92163",
+  "txt_file": "34-92163.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92163.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4543,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2670,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 3000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92164",
+  "txt_file": "34-92164.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92164.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 5033,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2669,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92210",
+  "txt_file": "34-92210.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92210.pdf",
+  "doc_type": "award_single",
+  "char_count": 2417,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2665,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 4000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92212",
+  "txt_file": "34-92212.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92212.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 9840,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2668,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92247",
+  "txt_file": "34-92247.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92247.pdf",
+  "doc_type": "award_single",
+  "char_count": 2374,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2664,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92248",
+  "txt_file": "34-92248.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92248.pdf",
+  "doc_type": "award_single",
+  "char_count": 3578,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2662,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92251",
+  "txt_file": "34-92251.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92251.pdf",
+  "doc_type": "award_single",
+  "char_count": 3405,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2663,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92411",
+  "txt_file": "34-92411.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92411.pdf",
+  "doc_type": "award_single",
+  "char_count": 2896,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2651,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92412",
+  "txt_file": "34-92412.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92412.pdf",
+  "doc_type": "award_single",
+  "char_count": 3419,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2650,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92413",
+  "txt_file": "34-92413.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92413.pdf",
+  "doc_type": "award_single",
+  "char_count": 3493,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2649,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92416",
+  "txt_file": "34-92416.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92416.pdf",
+  "doc_type": "award_single",
+  "char_count": 6101,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2647,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 40000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92456",
+  "txt_file": "34-92456.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92456.pdf",
+  "doc_type": "award_single",
+  "char_count": 5872,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2644,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 2900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92541",
+  "txt_file": "34-92541.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92541.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4456,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2637,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92542",
+  "txt_file": "34-92542.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92542.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 11160,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2636,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92587",
+  "txt_file": "34-92587.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92587.pdf",
+  "doc_type": "award_single",
+  "char_count": 2636,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2630,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92589",
+  "txt_file": "34-92589.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92589.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3161,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2629,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92621",
+  "txt_file": "34-92621.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92621.pdf",
+  "doc_type": "award_single",
+  "char_count": 2304,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2628,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92622",
+  "txt_file": "34-92622.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92622.pdf",
+  "doc_type": "award_single",
+  "char_count": 2131,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2627,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92623",
+  "txt_file": "34-92623.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92623.pdf",
+  "doc_type": "award_single",
+  "char_count": 2129,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2626,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 17000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92708",
+  "txt_file": "34-92708.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92708.pdf",
+  "doc_type": "mixed",
+  "char_count": 8532,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2622,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 4"
+  ]
+ },
+ {
+  "source_id": "34-92767",
+  "txt_file": "34-92767.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92767.pdf",
+  "doc_type": "award_single",
+  "char_count": 3229,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2621,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92777",
+  "txt_file": "34-92777.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92777.pdf",
+  "doc_type": "award_single",
+  "char_count": 3776,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2618,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92778",
+  "txt_file": "34-92778.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92778.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4329,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2617,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92780",
+  "txt_file": "34-92780.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92780.pdf",
+  "doc_type": "award_single",
+  "char_count": 4349,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2616,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 350000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92929",
+  "txt_file": "34-92929.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92929.pdf",
+  "doc_type": "award_single",
+  "char_count": 2465,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2612,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 700000.1,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92931",
+  "txt_file": "34-92931.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92931.pdf",
+  "doc_type": "award_single",
+  "char_count": 2440,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2611,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-92985",
+  "txt_file": "34-92985.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-92985.pdf",
+  "doc_type": "award_single",
+  "char_count": 13856,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2607,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2608,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 3",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-93013",
+  "txt_file": "34-93013.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93013.pdf",
+  "doc_type": "award_single",
+  "char_count": 2137,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2606,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93016",
+  "txt_file": "34-93016.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93016.pdf",
+  "doc_type": "award_single",
+  "char_count": 5906,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2605,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-93049",
+  "txt_file": "34-93049.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93049.pdf",
+  "doc_type": "award_single",
+  "char_count": 7924,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2604,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 7000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93055",
+  "txt_file": "34-93055.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93055.pdf",
+  "doc_type": "award_single",
+  "char_count": 2958,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2603,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93118",
+  "txt_file": "34-93118.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93118.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 22720,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2600,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 36000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2602,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 3"
+  ]
+ },
+ {
+  "source_id": "34-93233",
+  "txt_file": "34-93233.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93233.pdf",
+  "doc_type": "mixed",
+  "char_count": 8990,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2595,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-93274",
+  "txt_file": "34-93274.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93274.pdf",
+  "doc_type": "award_single",
+  "char_count": 1858,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2594,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 100000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93275",
+  "txt_file": "34-93275.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93275.pdf",
+  "doc_type": "award_single",
+  "char_count": 3427,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2593,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93286",
+  "txt_file": "34-93286.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93286.pdf",
+  "doc_type": "award_single",
+  "char_count": 1868,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2592,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93339",
+  "txt_file": "34-93339.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93339.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 7353,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2590,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93340",
+  "txt_file": "34-93340.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93340.pdf",
+  "doc_type": "award_single",
+  "char_count": 1724,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2589,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93370",
+  "txt_file": "34-93370.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93370.pdf",
+  "doc_type": "award_single",
+  "char_count": 4775,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2586,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93440",
+  "txt_file": "34-93440.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93440.pdf",
+  "doc_type": "award_single",
+  "char_count": 1936,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2584,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 24000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93441",
+  "txt_file": "34-93441.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93441.pdf",
+  "doc_type": "award_single",
+  "char_count": 2119,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2583,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 750000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93465",
+  "txt_file": "34-93465.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93465.pdf",
+  "doc_type": "award_single",
+  "char_count": 3064,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2577,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93547",
+  "txt_file": "34-93547.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93547.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 2721,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2573,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 12500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93635",
+  "txt_file": "34-93635.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93635.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 4874,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2566,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 240000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93636",
+  "txt_file": "34-93636.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93636.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 5796,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2569,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 6200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93637",
+  "txt_file": "34-93637.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93637.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 7641,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2567,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2568,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-93648",
+  "txt_file": "34-93648.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93648.pdf",
+  "doc_type": "award_single",
+  "char_count": 5792,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2565,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93685",
+  "txt_file": "34-93685.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93685.pdf",
+  "doc_type": "award_single",
+  "char_count": 5353,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2561,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 175000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93726",
+  "txt_file": "34-93726.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93726.pdf",
+  "doc_type": "award_single",
+  "char_count": 4322,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2560,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 4900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93812",
+  "txt_file": "34-93812.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93812.pdf",
+  "doc_type": "mixed",
+  "char_count": 8956,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2558,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-93913",
+  "txt_file": "34-93913.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93913.pdf",
+  "doc_type": "award_single",
+  "char_count": 2503,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2555,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 13000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93935",
+  "txt_file": "34-93935.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93935.pdf",
+  "doc_type": "award_single",
+  "char_count": 2448,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2554,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93936",
+  "txt_file": "34-93936.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93936.pdf",
+  "doc_type": "award_single",
+  "char_count": 2447,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2553,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-93945",
+  "txt_file": "34-93945.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93945.pdf",
+  "doc_type": "award_single",
+  "char_count": 3430,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2551,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93946",
+  "txt_file": "34-93946.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93946.pdf",
+  "doc_type": "award_single",
+  "char_count": 3412,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2552,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93947",
+  "txt_file": "34-93947.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93947.pdf",
+  "doc_type": "award_single",
+  "char_count": 2019,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2550,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 450000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-93948",
+  "txt_file": "34-93948.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-93948.pdf",
+  "doc_type": "award_single",
+  "char_count": 2059,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2549,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 20000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94019",
+  "txt_file": "34-94019.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94019.pdf",
+  "doc_type": "award_single",
+  "char_count": 4663,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2548,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 37000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-94020",
+  "txt_file": "34-94020.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94020.pdf",
+  "doc_type": "award_single",
+  "char_count": 3587,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2545,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94021",
+  "txt_file": "34-94021.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94021.pdf",
+  "doc_type": "award_single",
+  "char_count": 2022,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2546,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1800000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94022",
+  "txt_file": "34-94022.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94022.pdf",
+  "doc_type": "award_single",
+  "char_count": 1932,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2547,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94282",
+  "txt_file": "34-94282.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94282.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3779,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2541,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 375000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94288",
+  "txt_file": "34-94288.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94288.pdf",
+  "doc_type": "award_single",
+  "char_count": 2082,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2539,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94366",
+  "txt_file": "34-94366.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94366.pdf",
+  "doc_type": "award_single",
+  "char_count": 5005,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2538,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94375",
+  "txt_file": "34-94375.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94375.pdf",
+  "doc_type": "award_single",
+  "char_count": 2979,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2537,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94398",
+  "txt_file": "34-94398.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94398.pdf",
+  "doc_type": "mixed",
+  "char_count": 38088,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2534,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-94399",
+  "txt_file": "34-94399.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94399.pdf",
+  "doc_type": "mixed",
+  "char_count": 12530,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2532,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 38000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-94442",
+  "txt_file": "34-94442.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94442.pdf",
+  "doc_type": "award_single",
+  "char_count": 4838,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2531,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94458",
+  "txt_file": "34-94458.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94458.pdf",
+  "doc_type": "award_single",
+  "char_count": 1955,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2530,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94459",
+  "txt_file": "34-94459.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94459.pdf",
+  "doc_type": "award_single",
+  "char_count": 1634,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2529,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94460",
+  "txt_file": "34-94460.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94460.pdf",
+  "doc_type": "award_single",
+  "char_count": 1932,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2528,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94461",
+  "txt_file": "34-94461.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94461.pdf",
+  "doc_type": "award_single",
+  "char_count": 1997,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2527,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 60000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94519",
+  "txt_file": "34-94519.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94519.pdf",
+  "doc_type": "award_single",
+  "char_count": 4862,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2525,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94589",
+  "txt_file": "34-94589.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94589.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3086,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2524,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 160000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94736",
+  "txt_file": "34-94736.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94736.pdf",
+  "doc_type": "award_single",
+  "char_count": 2473,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2518,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 450000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94737",
+  "txt_file": "34-94737.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94737.pdf",
+  "doc_type": "award_single",
+  "char_count": 2222,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2517,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 45000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94738",
+  "txt_file": "34-94738.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94738.pdf",
+  "doc_type": "award_single",
+  "char_count": 3808,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2516,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94767",
+  "txt_file": "34-94767.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94767.pdf",
+  "doc_type": "award_single",
+  "char_count": 3201,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2514,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 580000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94789",
+  "txt_file": "34-94789.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94789.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3973,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2513,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 6000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-94797",
+  "txt_file": "34-94797.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94797.pdf",
+  "doc_type": "award_single",
+  "char_count": 4227,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2512,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-94860",
+  "txt_file": "34-94860.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94860.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 14156,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2509,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-94946",
+  "txt_file": "34-94946.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-94946.pdf",
+  "doc_type": "award_single",
+  "char_count": 2078,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2506,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 16000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95291",
+  "txt_file": "34-95291.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95291.pdf",
+  "doc_type": "award_single",
+  "char_count": 1787,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2488,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95292",
+  "txt_file": "34-95292.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95292.pdf",
+  "doc_type": "award_single",
+  "char_count": 2096,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2487,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 3000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95304",
+  "txt_file": "34-95304.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95304.pdf",
+  "doc_type": "award_single",
+  "char_count": 3578,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2486,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95309",
+  "txt_file": "34-95309.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95309.pdf",
+  "doc_type": "award_single",
+  "char_count": 3610,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2485,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 17000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95408",
+  "txt_file": "34-95408.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95408.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 3042,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2483,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.2,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95443",
+  "txt_file": "34-95443.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95443.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 6655,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2482,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95490",
+  "txt_file": "34-95490.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95490.pdf",
+  "doc_type": "award_single",
+  "char_count": 8437,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2474,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 70000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-95537",
+  "txt_file": "34-95537.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95537.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 2959,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2471,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-95748",
+  "txt_file": "34-95748.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95748.pdf",
+  "doc_type": "award_single",
+  "char_count": 2665,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2463,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-95802",
+  "txt_file": "34-95802.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95802.pdf",
+  "doc_type": "award_single",
+  "char_count": 3166,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2462,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 280000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-95834",
+  "txt_file": "34-95834.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-95834.pdf",
+  "doc_type": "award_single",
+  "char_count": 4579,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2458,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96012",
+  "txt_file": "34-96012.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96012.pdf",
+  "doc_type": "award_single",
+  "char_count": 1644,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2452,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 825000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96076",
+  "txt_file": "34-96076.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96076.pdf",
+  "doc_type": "award_single",
+  "char_count": 6370,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2448,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96119",
+  "txt_file": "34-96119.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96119.pdf",
+  "doc_type": "award_single",
+  "char_count": 1928,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2446,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2700000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96124",
+  "txt_file": "34-96124.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96124.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 6528,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2441,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96128",
+  "txt_file": "34-96128.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96128.pdf",
+  "doc_type": "award_single",
+  "char_count": 5528,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2445,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96129",
+  "txt_file": "34-96129.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96129.pdf",
+  "doc_type": "award_single",
+  "char_count": 4475,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2444,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96178",
+  "txt_file": "34-96178.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96178.pdf",
+  "doc_type": "award_single",
+  "char_count": 2925,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2443,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 10000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96231",
+  "txt_file": "34-96231.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96231.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 15360,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2436,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-96381",
+  "txt_file": "34-96381.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96381.pdf",
+  "doc_type": "mixed",
+  "char_count": 14048,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2426,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 20000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-96399",
+  "txt_file": "34-96399.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96399.pdf",
+  "doc_type": "mixed",
+  "char_count": 16237,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2424,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 4"
+  ]
+ },
+ {
+  "source_id": "34-96439",
+  "txt_file": "34-96439.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96439.pdf",
+  "doc_type": "mixed",
+  "char_count": 20811,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2422,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-96474",
+  "txt_file": "34-96474.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96474.pdf",
+  "doc_type": "award_single",
+  "char_count": 2516,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2418,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 20000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96527",
+  "txt_file": "34-96527.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96527.pdf",
+  "doc_type": "award_single",
+  "char_count": 8262,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2416,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 29000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96604",
+  "txt_file": "34-96604.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96604.pdf",
+  "doc_type": "award_single",
+  "char_count": 12974,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2413,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 5000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96641",
+  "txt_file": "34-96641.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96641.pdf",
+  "doc_type": "award_single",
+  "char_count": 5488,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2412,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 900000.3,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-96642",
+  "txt_file": "34-96642.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96642.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 11957,
+  "n_awarded": 2,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2410,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2411,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-96656",
+  "txt_file": "34-96656.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96656.pdf",
+  "doc_type": "mixed",
+  "char_count": 14930,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2408,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 5000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-96705",
+  "txt_file": "34-96705.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96705.pdf",
+  "doc_type": "mixed",
+  "char_count": 23042,
+  "n_awarded": 3,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2398,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2399,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2400,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 3",
+   "Claimant 4"
+  ]
+ },
+ {
+  "source_id": "34-96765",
+  "txt_file": "34-96765.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96765.pdf",
+  "doc_type": "mixed",
+  "char_count": 11279,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2393,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-96923",
+  "txt_file": "34-96923.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-96923.pdf",
+  "doc_type": "award_single",
+  "char_count": 4382,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2385,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97051",
+  "txt_file": "34-97051.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97051.pdf",
+  "doc_type": "award_single",
+  "char_count": 2913,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2380,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-97285",
+  "txt_file": "34-97285.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97285.pdf",
+  "doc_type": "mixed",
+  "char_count": 10974,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2360,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-97295",
+  "txt_file": "34-97295.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97295.pdf",
+  "doc_type": "award_single",
+  "char_count": 2644,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2359,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1900000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97438",
+  "txt_file": "34-97438.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97438.pdf",
+  "doc_type": "mixed",
+  "char_count": 28812,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2350,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 3"
+  ]
+ },
+ {
+  "source_id": "34-97524",
+  "txt_file": "34-97524.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97524.pdf",
+  "doc_type": "award_single",
+  "char_count": 3042,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2347,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 3000.0,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97573",
+  "txt_file": "34-97573.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97573.pdf",
+  "doc_type": "award_single",
+  "char_count": 1811,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2345,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97598",
+  "txt_file": "34-97598.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97598.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 14427,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2344,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97683",
+  "txt_file": "34-97683.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97683.pdf",
+  "doc_type": "award_single",
+  "char_count": 2076,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2336,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-97805",
+  "txt_file": "34-97805.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97805.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 9440,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2329,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-97879",
+  "txt_file": "34-97879.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-97879.pdf",
+  "doc_type": "award_single",
+  "char_count": 4202,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2322,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 9000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-98054",
+  "txt_file": "34-98054.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98054.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 40134,
+  "n_awarded": 6,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2313,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2314,
+    "label": "Claimant 3",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2315,
+    "label": "Claimant 4",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2316,
+    "label": "Claimant 7",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2317,
+    "label": "Claimant 8",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2318,
+    "label": "Claimant 10",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 3",
+   "Claimant 4",
+   "Claimant 7",
+   "Claimant 8",
+   "Claimant 10"
+  ]
+ },
+ {
+  "source_id": "34-98219",
+  "txt_file": "34-98219.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98219.pdf",
+  "doc_type": "mixed",
+  "char_count": 11656,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2307,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 18000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2"
+  ]
+ },
+ {
+  "source_id": "34-98235",
+  "txt_file": "34-98235.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98235.pdf",
+  "doc_type": "award_single",
+  "char_count": 2131,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2305,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-98236",
+  "txt_file": "34-98236.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98236.pdf",
+  "doc_type": "award_single",
+  "char_count": 2041,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2304,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 600000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-98736",
+  "txt_file": "34-98736.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98736.pdf",
+  "doc_type": "award_single",
+  "char_count": 2780,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2296,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 400000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-98985",
+  "txt_file": "34-98985.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-98985.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 2888,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2289,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "34-99229",
+  "txt_file": "34-99229.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99229.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 16055,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2280,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 13000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 10"
+  ]
+ },
+ {
+  "source_id": "34-99312",
+  "txt_file": "34-99312.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99312.pdf",
+  "doc_type": "award_single",
+  "char_count": 2056,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2277,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-99313",
+  "txt_file": "34-99313.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99313.pdf",
+  "doc_type": "award_single",
+  "char_count": 2028,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2276,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 1500000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-99669",
+  "txt_file": "34-99669.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99669.pdf",
+  "doc_type": "award_single",
+  "char_count": 2594,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2270,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-99890",
+  "txt_file": "34-99890.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99890.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 11657,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2262,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 2000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-99916",
+  "txt_file": "34-99916.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99916.pdf",
+  "doc_type": "award_single",
+  "char_count": 6839,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2259,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 750000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "34-99929",
+  "txt_file": "34-99929.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\34-99929.pdf",
+  "doc_type": "award_single",
+  "char_count": 2110,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2257,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": 30.0,
+    "award_pct_high": 30.0
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "award-and-denial-orders-32723",
+  "txt_file": "award-and-denial-orders-32723.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\award-and-denial-orders-32723.pdf",
+  "doc_type": "mixed",
+  "char_count": 33258,
+  "n_awarded": 3,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2370,
+    "label": "Claimant 1",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 32000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2371,
+    "label": "Claimant 2",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   },
+   {
+    "claimant_id": 2372,
+    "label": "Claimant 4",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": null,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant 1",
+   "Claimant 2",
+   "Claimant 4",
+   "Claimant 3"
+  ]
+ },
+ {
+  "source_id": "award-order-61124",
+  "txt_file": "award-order-61124.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\award-order-61124.pdf",
+  "doc_type": "award_single",
+  "char_count": 1368,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2242,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 0,
+     "delay": 0,
+     "interference": 0
+    },
+    "award_dollar": 200000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "award-orders-33123_0",
+  "txt_file": "award-orders-33123_0.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\award-orders-33123_0.pdf",
+  "doc_type": "award_aggregate",
+  "char_count": 15331,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 2363,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 0,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 9000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ },
+ {
+  "source_id": "final-order-04072026",
+  "txt_file": "final-order-04072026.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\final-order-04072026.pdf",
+  "doc_type": "award_single",
+  "char_count": 68879,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1994,
+    "label": "Joint Claimants",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 0
+    },
+    "award_dollar": 50000000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Joint Claimants"
+  ]
+ },
+ {
+  "source_id": "final-order-04072026-2",
+  "txt_file": "final-order-04072026-2.txt",
+  "pdf_path": "01grab\\sec\\pdfs\\final-order-04072026-2.pdf",
+  "doc_type": "award_single",
+  "char_count": 3482,
+  "n_awarded": 1,
+  "awarded_claimants": [
+   {
+    "claimant_id": 1993,
+    "label": "Claimant",
+    "outcome": "awarded",
+    "db_flags": {
+     "internal_compliance": 1,
+     "culpability": 1,
+     "delay": 1,
+     "interference": 1
+    },
+    "award_dollar": 300000.0,
+    "award_pct_low": null,
+    "award_pct_high": null
+   }
+  ],
+  "all_claimant_labels": [
+   "Claimant"
+  ]
+ }
+]

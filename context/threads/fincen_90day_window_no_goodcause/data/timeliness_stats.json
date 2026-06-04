@@ -1,0 +1,51 @@
+{
+  "sec_denial_category": {
+    "no_nexus": 530,
+    "original_information_failed": 133,
+    "untimely": 70,
+    "NULL": 51,
+    "voluntary_failed": 9,
+    "frivolous_bar": 5
+  },
+  "sec_total_denied": 798,
+  "sec_untimely_denials": 70,
+  "sec_untimely_engaging_waiver_doctrine": 18,
+  "sec_awarded_orders_discussing_waiver": {
+    "hits": 8,
+    "of": 338
+  },
+  "sec_denied_orders_discussing_waiver": {
+    "hits": 39,
+    "of": 798
+  },
+  "representative_quotes": [
+    {
+      "claimant_id": 1980,
+      "quote": "f the Exchange Act or Exchange Act Rule 21F-8(a). FINAL ORDER THIS PRELIMINARY SUMMARY DISPOSITION BECAME THE FINAL ORDER OF THE COMMISSION ON APRIL 19, 2026, PURSUANT"
+    },
+    {
+      "claimant_id": 2065,
+      "quote": "f the Exchange Act or Exchange Act Rule 21F-8(a)."
+    },
+    {
+      "claimant_id": 2265,
+      "quote": "onary authority under Exchange Act Rule 21F-8(a) to excuse Claimant 2\u2019s failure to comply with the award application timeliness requirement.7 4 Section 36(a) of the Exc"
+    },
+    {
+      "claimant_id": 2284,
+      "quote": "iciencies pursuant to Exchange Act Rule 21F-8(a).5 Claimant argues that \u201cextraordinary circumstances\u201d warranting a waiver of the procedural requirements exist because C"
+    },
+    {
+      "claimant_id": 2326,
+      "quote": "ason for the failure to timely file was beyond the claimant\u2019s control.\u201d13 Further, we have identified \u201cattorney misconduct or serious illness\u201d that prevented a timely filing as two examples"
+    },
+    {
+      "claimant_id": 2373,
+      "quote": "ason for the failure to timely file was beyond the claimant\u2019s control.\u201d24 The Commission has identified \u201cattorney misconduct or serious illness\u201d that prevented a timely filing as two exampl"
+    }
+  ],
+  "_notes": {
+    "premise_correction": "SEC Rule 21F-10(b)'s 90-day deadline has NO tolling text; the waiver valve is Rule 21F-8(a) ('waive any of these procedures based upon a showing of extraordinary circumstances'), applied via SEC adjudicatory orders (the 'beyond the claimant's control' doctrine). FinCEN's NPRM has NO analog.",
+    "scope": "Descriptive: realized SEC record of a 90-day-clock-plus-21F-8(a)-waiver regime. No tip/NoCA timestamps in the DB, so we cannot compute per-claimant lateness; the count is denial-ground coding, a floor."
+  }
+}

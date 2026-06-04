@@ -1,0 +1,98 @@
+{
+  "thread": "fincen_no_noca_unreviewable_gate",
+  "type": "comment",
+  "generated": "2026-05-29",
+  "cfr_hook": "31 CFR 1010.930(d)(1) + (g); load-bearing codified discretion = (g)(1) + (g)(2)(i)",
+  "rfc": "§IV #11",
+  "argument_class": "structural/design (DB has NO FinCEN rows and NO NoCA/conversion fields)",
+
+  "db_comparator_descriptive_not_causal": {
+    "source": "02build/wb.db (FROZEN, opened file:02build/wb.db?mode=ro)",
+    "reproduced_read_only": true,
+    "sec_claimants_total": 1162,
+    "sec_claimants_by_outcome": {"awarded": 338, "denied": 798, "barred": 10, "null": 16},
+    "sec_orders": 1011,
+    "sec_fiscal_year_range": [2012, 2026],
+    "sec_denial_category_among_denied": {
+      "no_nexus": 530,
+      "original_information_failed": 133,
+      "untimely": 70,
+      "null_uncategorized": 51,
+      "voluntary_failed": 9,
+      "frivolous_bar": 5
+    },
+    "cftc_claimants_total": 507,
+    "cftc_claimants_by_outcome": {"awarded": 72, "denied": 422, "mixed": 13},
+    "cftc_orders": 148,
+    "sec_plus_cftc_claimants_each_appealable": 1669,
+    "interpretation": "Every peer claimant gets a written, appealable per-claimant determination (denials reasoned/categorized). FinCEN's declined-NoCA population produces NO determination and is invisible to this DB and to a reviewing court. Descriptive cross-program contrast, NOT causal."
+  },
+
+  "fincen_own_reg_analysis": {
+    "tip_to_award_application_conversion_pct": 3,
+    "tips_supplemented_pct": 61,
+    "avg_times_supplemented": 2,
+    "source": "NPRM 91 FR 16328, PDF p.58 (FR printed p.16352), §VI regulatory analysis",
+    "verbatim_conversion": "the individuals who submitted approximately three (3) percent of original tips later submitted an application for an award",
+    "verbatim_supplement": "approximately sixty-one (61) percent of tips submitted are subsequently supplemented, and ... each tip ... is, on average, supplemented twice",
+    "honest_caveat": "UNDECOMPOSED (no qualifying action vs. NoCA-posted-but-never-applied vs. merit failure) and drawn from a forecast-laden table series. Upper-bound SYMPTOM of access loss, NOT a measured no-NoCA loss rate. Do NOT state as '97% lost to the no-NoCA gate.'"
+  },
+
+  "anchor_verifications": [
+    {
+      "claim": "Whether to publish a NoCA shall be at FinCEN's discretion",
+      "status": "confirmed",
+      "binding_text_anchor": "31 CFR 1010.930(g)(1) (discretion over 'any determination') + (g)(2)(i) ('may be published ... if applicable')",
+      "preamble_gloss": "§III.D.1, NPRM PDF p.29: 'whether a notice of a covered action should be published, shall be at FinCEN's discretion.'",
+      "note": "Re-anchored from (d)(1) (timing-only) to (g)(1)+(g)(2)(i) per adversarial review; citing only (d)(1) was dismissible on a technicality."
+    },
+    {
+      "claim": "Appeal under (g)(1) presupposes a final determination, which presupposes a posted NoCA; a no-NoCA tip is functionally unreviewable",
+      "status": "confirmed",
+      "source": "NPRM PDF p.102 (g)(1)-(2); p.94-95 (d)(1) clock keyed to NoCA 'first published'; 31 U.S.C. 5323(f)(1)-(2)(A) (only AWARD determination appealable); §III.G p.46 (charging decisions 'not appealable by whistleblowers')",
+      "note": "'Functionally' (not 'legally') unreviewable: non-posting downstream of charging decision, presumptively unreviewable under Heckler v. Chaney / 5 U.S.C. 701(a)(2)."
+    },
+    {
+      "claim": "WBs bear complete responsibility to monitor; Treasury/DOJ not required to notify",
+      "status": "confirmed",
+      "source": "NPRM PDF p.29-30: 'whistleblowers would bear complete responsibility for monitoring ... Treasury and DOJ are not required to contact whistleblowers directly.'"
+    },
+    {
+      "claim": "~3% tip->award-application conversion; ~61% supplemented (avg twice)",
+      "status": "confirmed",
+      "source": "NPRM PDF p.58 (FR printed 16352)"
+    },
+    {
+      "claim": "SEC posts a NoCA MANDATORILY on an objective >$1M trigger and issues a written appealable denial order",
+      "status": "confirmed",
+      "source": "17 CFR 240.21F-10(a) ('will cause to be published'); 21F-10(d),(f); Rule 21F-13; 15 U.S.C. 78u-6(f)"
+    },
+    {
+      "claim": "CFTC posts a NoCA mandatorily",
+      "status": "confirmed",
+      "source": "17 CFR 165.7 ('the Commission will publish ... a Notice of Covered Action')"
+    },
+    {
+      "claim": "SEC's NoCA-posting is an unconditional duty to post on any meritorious tip",
+      "status": "partial",
+      "source": "Rule 21F-10(a): posts after a covered ACTION >$1M, not on every tip. True contrast = mandatory objective trigger (peers) vs. discretionary gate (FinCEN), NOT 'peers adjudicate every tip.' Stated honestly; not overclaimed."
+    }
+  ],
+
+  "adversarial_review_summary": {
+    "claim_A_discretion": {"verdict": "weakened_then_reframed", "fix": "re-anchor cite (d)(1) -> (g)(1)+(g)(2)(i)"},
+    "claim_B_unreviewable_chain": {"verdict": "survives_strengthened", "note": "keep 'functionally unreviewable'"},
+    "claim_C_3pct_symptom": {"verdict": "survives", "fix": "soften 'historical+forecast' to 'forecast-laden table series'"},
+    "claim_D_peer_reviewability": {"verdict": "survives", "fix": "frame as mandatory objective trigger vs discretionary gate, not 'adjudicate every tip'"}
+  },
+
+  "fabricated_cites_avoided": ["31 CFR 1010.95x/.96x/.97x", "$300M FinCEN fund cap (that is SEC's)", "RFC #14"],
+
+  "caveats": [
+    "STRUCTURAL/DESIGN argument: wb.db has NO FinCEN rows and NO NoCA/conversion fields.",
+    "3% is FinCEN's own aggregate, undecomposed and forecast-laden — upper-bound symptom, not a measured no-NoCA loss rate.",
+    "SEC (1,162) and CFTC (507) counts are DESCRIPTIVE cross-program contrasts, NOT causal proof that notice changes outcomes.",
+    "In-range award AMOUNT is unappealable under BOTH 78u-6(f) and FinCEN (g)(1) — parity, not a SEC advantage; separate thread fincen_appealable_amount_carveout.",
+    "No fabricated cites used."
+  ]
+}

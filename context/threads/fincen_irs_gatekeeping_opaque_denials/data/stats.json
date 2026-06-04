@@ -1,0 +1,78 @@
+{
+  "thread": "fincen_irs_gatekeeping_opaque_denials",
+  "generated": "2026-05-29",
+  "source": {
+    "file": "context/threads/_augmentation/irs_legal_issue/extractions.jsonl",
+    "n": 46,
+    "description": "Reported Tax Court / Court of Federal Claims IRC sec 7623 whistleblower opinions FY2007-2025, LLM-extracted (legal_issue_category + outcome_for_whistleblower + cites_6103). Litigated/reported-opinion convenience corpus; DESCRIPTIVE not causal.",
+    "verified_reproduced_by": "src/recompute_gatekeeping_share.py"
+  },
+  "category_distribution": {
+    "jurisdiction_determination": 11,
+    "collected_proceeds_threshold": 8,
+    "anonymity_sealing_6103": 7,
+    "timeliness_30day": 5,
+    "scope_standard_of_review": 5,
+    "abuse_of_discretion_merits": 3,
+    "mandatory_vs_discretionary": 2,
+    "summary_judgment_procedure": 2,
+    "collection_due_process": 1,
+    "section_6103_disclosure": 1,
+    "bankruptcy_stay": 1
+  },
+  "gatekeeping_cuts": {
+    "clean_reachability_core_jurisdiction_plus_timeliness": {"n": 16, "pct": 34.8, "categories": ["jurisdiction_determination", "timeliness_30day"]},
+    "three_cat_reachability_plus_anonymity": {"n": 23, "pct": 50.0, "categories": ["jurisdiction_determination", "timeliness_30day", "anonymity_sealing_6103"], "caveat": "6 of 7 anonymity cases are WB-protective common-law motions, only 1 (14106-10W) cites 6103; reframe anonymity as WB-protective gatekeeping cost, not 6103 opacity."},
+    "broad_seven_cat_reviewability": {"n": 33, "pct": 71.7, "categories": ["jurisdiction_determination", "timeliness_30day", "anonymity_sealing_6103", "scope_standard_of_review", "mandatory_vs_discretionary", "summary_judgment_procedure", "collection_due_process"], "note": "Corrects the gather's erroneous '26/46 = 56.5%'; correct broad figure is 33/46 ~= 72%."},
+    "award_merits_residue": {"n": 11, "pct": 23.9, "categories": ["collected_proceeds_threshold", "abuse_of_discretion_merits"]}
+  },
+  "outcomes": {"procedural_win": 21, "denied": 20, "mixed": 3, "remanded": 2},
+  "outcomes_provenance": "Canonical = wb.db irs_opinions.outcome (post 2026-05-29 migration): 21 procedural_win / 20 award_denied / 3 mixed / 2 remanded. The augmentation JSONL (and src/recompute_gatekeeping_share.py reading it) still codes docket 17985-19W as 'mixed', yielding 4 mixed / 1 remanded; the migration named-fix reclassified 17985-19W mixed->remanded at source (WBO determination held an abuse of discretion, not upheld on review = remand-type, no merits award). Use the wb.db canonical tally. Immaterial to the argument: procedural_win/denied is unchanged at 21/20.",
+  "section_6103": {
+    "opinions_citing_6103": 10,
+    "dockets": ["14106-10W", "22231-12W", "10683-13W", "11099-13W", "21276-13W", "2181-15W", "17985-19W", "972-17W", "7208-17W", "8391-18W"],
+    "anonymity_cases_citing_6103": 1,
+    "anonymity_cases_total": 7,
+    "note": "Use binary 10/46 not summed hits; 972-17W's 109 hits is an outlier 6103-specific opinion."
+  },
+  "key_cases": {
+    "Myers_2181-15W": {
+      "cite": "148 T.C. No. 20 (2017)",
+      "category": "timeliness_30day",
+      "outcome": "denied",
+      "holding": "Each WBO letter is an appealable 'determination'; actual notice without prejudicial delay starts the 30-day clock; petition untimely -> dismissed for lack of jurisdiction.",
+      "6103_letter_quote": "we cannot share our analysis with you because of the taxpayer privacy provisions of section 6103",
+      "quote_provenance": "extraction holding_summary (recitation of WBO letter), NOT the quote-gated evidence_quote field",
+      "framing": "confirmed against 148 T.C. No. 20; frame as IRS's stated rationale, not a court holding that 6103 requires opacity"
+    },
+    "22231-12W": {"cite": "T.C. Memo. 2014-157", "category": "jurisdiction_determination", "holding": "Dismissed as premature (no 'determination' yet); 6103 cited as IRS's stated reason it could not discuss matters with WB's counsel."},
+    "972-17W": {"cite": "159 T.C. No. 1 (2022)", "category": "section_6103_disclosure", "outcome": "mixed", "n_6103_hits": 109, "holding": "Sec 6103(h)(4)(A) AUTHORIZES the IRS to submit the unredacted administrative record to the COURT for in-camera review; IRS's 6103 reliance to withhold from the court rejected.", "scope_caveat": "Reaches disclosure to the TRIBUNAL only, not to the claimant; preserves the 6103(h)(4) informant-identity/impairment carve-out."}
+  },
+  "nprm_anchor": {
+    "provisions": {
+      "1010.930(b)(2)": {"pdf_p": 89, "issue": "undefined 'reasonable time' to also re-file with FinCEN; deferred to separate guidance", "rfc": "Sec IV RFC #3 (PDF p.47) asks whether it should be a specific number of days"},
+      "1010.930(g)(1)": {"pdf_p": 102, "issue": "whether/to-whom/amount discretionary; final determination appealable to Court of Appeals within 30 days EXCEPT the AMOUNT (when made in accordance with the award provision)"},
+      "1010.930(g)(3)": {"pdf_p": 103, "issue": "administrative record EXCLUDES pre-decisional/deliberative, BSA-reported, law-enforcement-sensitive, classified, privileged, other-claimant, and other-agency-held (e.g. OFAC) materials"},
+      "1010.930(d)(1)": {"pdf_p": 94, "issue": "WBs bear 'complete responsibility to monitor' for NoCAs; appeal requires Final Determination requires posted NoCA; no contest path for non-posted NoCA"},
+      "1010.930(e)(4)": {"pdf_p": 99, "issue": "written preliminary determination + >=30 days to respond; NO statement-of-reasons commitment for denials"}
+    },
+    "no_noca_rfc": "NONE enumerated (prior 'RFC #14/#16' were fabrications); raise under Sec IV #11 + catch-all",
+    "source": "context/src/nprm_section_index.md (VERIFIED)"
+  },
+  "external_verifications": [
+    {"claim": "26 U.S.C. 7623(b)(4) provides a 30-day window to appeal a WBO award determination to the Tax Court", "status": "confirmed", "source": "govinfo.gov USCODE title26 sec7623(b)(4) verbatim"},
+    {"claim": "The 30-day 7623(b)(4) period is a hard JURISDICTIONAL bar", "status": "does not hold", "source": "Myers v. Comm'r I, 928 F.3d 1025, 1035-37 (D.C. Cir. 2019): NOT jurisdictional, equitable tolling applies. Jurisdictional gate is 7623(b)(1) 'proceeded against a taxpayer' (Myers No. 24-1244 (D.C. Cir. 2025, per curiam unpublished); Li 22 F.4th 1014; Shands 111 F.4th 1)"},
+    {"claim": "Myers WBO letter cites 6103 ('cannot share our analysis ... section 6103')", "status": "confirmed", "source": "extraction holding_summary (opinion's recitation); confirmed against 148 T.C. No. 20"},
+    {"claim": "SEC issues reasoned denial ORDERS and the SEC award amount is reviewable (unlike FinCEN)", "status": "does not hold", "source": "15 U.S.C. 78u-6(f) is word-for-word parallel to FinCEN (g)(1) (amount non-appealable when made in accordance with award provision); SEC Rule 21F-10(d) requires grounds only on ALLOWED claims. DO NOT USE this comparator."},
+    {"claim": "IRS WB court litigation is dominated by gatekeeping (jurisdiction/timeliness) not merits", "status": "confirmed-descriptive", "source": "this corpus, n=46; 16/46 (35%) jurisdiction+timeliness; honest denominator; descriptive not causal"}
+  ],
+  "caveats": [
+    "Small N (46) and selection: litigated/reported-opinion subset, NOT the full claim population; over-represents disputes. Phrase as 'the litigation that exists is about gatekeeping', not '% of all IRS WB claims'.",
+    "Category = single dominant legal issue per opinion; some blend gatekeeping + merits.",
+    "cites_6103 is a coarse binary; 972-17W's 109 hits is an outlier; use 10/46 not summed hits.",
+    "3 rows (24178-09W, 6674-13W, 6748-13W) are curated-holding/metadata-only (needs_review=True); categories reliable.",
+    "Myers 6103 quote is from holding_summary recitation; confirmed against 148 T.C. No. 20.",
+    "6 of 7 anonymity cases are WB-protective common-law motions, not 6103 opacity (only 14106-10W cites 6103).",
+    "Descriptive, not causal."
+  ]
+}

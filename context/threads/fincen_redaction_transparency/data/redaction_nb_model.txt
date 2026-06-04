@@ -1,0 +1,48 @@
+========================================================================
+STEP 3 — Negative-Binomial: redaction intensity vs award status (CFTC)
+========================================================================
+N orders = 148 | award orders = 53 | deny-only = 95 | zero-redaction orders = 45
+redaction_count: mean=22.2 var=896.6 (var/mean=40.5 -> NB, not Poisson)
+
+Descriptive (median redactions per page):
+  has_award=0: n= 95  med red/page=2.00  med pages=3  med claimants=1
+  has_award=1: n= 53  med red/page=5.50  med pages=4  med claimants=2
+
+------------------------------------------------------------------------
+MODEL: redactions ~ has_award + n_claimants, offset=log(pages)
+  offset = log_pages (exposure)  |  Poisson Pearson dispersion = 12.2 (>>1 confirms NB)
+  NB alpha (overdispersion) = 1.774
+  term                 coef   IRR=exp        p   95% CI (IRR)
+  const               1.041     2.831 3.82e-11   [2.080, 3.854]
+  has_award           0.675     1.964  0.00374   [1.244, 3.100]
+  n_claimants         0.005     1.005    0.813   [0.967, 1.043]
+  => holding claimant count fixed, paying an award multiplies the per-page redaction rate by 1.96x (p=0.00374).
+
+------------------------------------------------------------------------
+MODEL: ROBUSTNESS chars-offset: ~ has_award + n_claimants, offset=log(chars)
+  offset = log_chars (exposure)  |  Poisson Pearson dispersion = 11.7 (>>1 confirms NB)
+  NB alpha (overdispersion) = 1.603
+  term                 coef   IRR=exp        p   95% CI (IRR)
+  const              -6.046     0.002        0   [0.002, 0.003]
+  has_award           0.415     1.515   0.0616   [0.980, 2.341]
+  n_claimants        -0.009     0.991    0.618   [0.956, 1.027]
+  => holding claimant count fixed, paying an award multiplies the per-page redaction rate by 1.51x (p=0.0616).
+
+------------------------------------------------------------------------
+MODEL: ROBUSTNESS continuous: ~ n_awarded + n_claimants, offset=log(pages)
+  offset = log_pages (exposure)  |  Poisson Pearson dispersion = 12.1 (>>1 confirms NB)
+  NB alpha (overdispersion) = 1.803
+  term                 coef   IRR=exp        p   95% CI (IRR)
+  const               1.117     3.057 3.09e-13   [2.264, 4.128]
+  n_awarded           0.384     1.468   0.0164   [1.073, 2.009]
+  n_claimants         0.001     1.001    0.939   [0.965, 1.039]
+
+========================================================================
+READING IT (for the comment):
+  - If has_award IRR > 1 with p<.05 across specs, the award->redaction gap is NOT
+    explained by document length (offset) or by number of identities (n_claimants).
+  - That is the descriptive evidence that redaction tracks the PAY decision, the
+    pattern Peirce & Uyeda flagged at the SEC.
+CAVEATS to keep in the comment: CFTC-only; redaction_count is a severity PROXY, not
+  a field census; N=148; descriptive not causal. Consider ZINB (45/148 zeros) as a
+  further robustness check; Step-4 field-classification is what proves WHAT is hidden.

@@ -1,0 +1,21 @@
+{
+  "n_untimely_coded": 70,
+  "n_total_sec_denied": 798,
+  "by_ground": {
+    "ninetyday_deadline": 40,
+    "no_nexus_only": 23,
+    "unclear": 2,
+    "form_manner_not_wb": 3,
+    "pre_2010_bar": 2
+  },
+  "ninetyday_subsplit": {
+    "with_nexus": 17,
+    "sole_or_primary": 23
+  },
+  "ninety_day_operative_count": 40,
+  "share_of_all_denials_untimely_label": 0.0877,
+  "share_of_all_denials_true_90day": 0.0501,
+  "keyword_crosscheck_agreement": "68/70",
+  "_headline_correction": "The 90-day award-application clock (21F-10(b), the 1010.930(d)(1) analog) is an operative denial ground in 40 of 70 'untimely'-coded SEC denials, NOT all 70. Of the 40: 23 state the deadline as the sole/primary ground, 17 pair it with a no-causation ground. The other 30: 23 no-causation only, 3 not-a-whistleblower/form-manner, 2 Dodd-Frank pre-2010 bar, 2 unclear.",
+  "_limitation": "denial_reason_text capped at 1500 chars; 'no_nexus_only' = no 90-day ground in the CAPTURED text, not a proven mis-code of the full order. The 90-day count is a floor."
+}

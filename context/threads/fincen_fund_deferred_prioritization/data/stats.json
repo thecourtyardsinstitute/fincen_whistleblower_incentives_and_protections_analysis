@@ -1,0 +1,120 @@
+{
+  "thread": "fincen_fund_deferred_prioritization",
+  "cfr_section": "1010.930(e)(5) + (e)(2)",
+  "rfc_vehicle": "§IV #11 (organization/usability) + §VI.F (regulatory-analysis data); no enumerated Fund-design RFC",
+  "date": "2026-05-29",
+  "posture": "descriptive cross-program contrast; design-anticipatory (no FinCEN payout history exists)",
+  "headline": "FinCEN §1010.930(e)(5) defers WB payment to 'when amounts become available' and prioritizes 'at its discretion' with NO published ordering rule. Dollars are statutorily guaranteed (31 U.S.C. 5323(b)(4) carries SEC's $300M cap + shortfall-cure); the unbounded, unreviewable surface is the TIMING/ORDER of payment. Fix the RULE: written FIFO-by-final-determination-date prioritization + deferral-length cap + periodic fund-balance/obligation disclosure.",
+
+  "scope_of_the_problem": {
+    "what_is_not_the_problem": "FinCEN's (e)(5) is NOT missing a cap or a shortfall-cure. 31 U.S.C. 5323(b)(4)(A) = $300,000,000 cap (identical to SEC); 31 U.S.C. 5323(b)(4)(B) = the shortfall-cure analog of SEC 78u-6(g)(3)(B). FinCEN HAS both; cap/cure live upstream in the statute, not the rule.",
+    "the_actual_problem": "RULE §1010.930(e)(5) implements the statutory cure with UNPUBLISHED, DISCRETIONARY prioritization and no written ordering rule; the TIMING/ORDER among awardees behind a mega-action is unbounded and unreviewable.",
+    "comparator_logic": "CFTC's distress comes from its $100M cap being LOWER than FinCEN's $300M; FinCEN's higher cap + cure leave it BETTER-positioned than CFTC on dollars. CFTC evidence supports 'deferred/cross-year/queued payment is a real failure mode', NOT 'FinCEN is exposed like CFTC'."
+  },
+
+  "nprm_anchor": {
+    "provision": "31 CFR 1010.930(e)(5) 'Availability of funds' (PDF p.99) + (e)(2) advance/amortizing payment agreement (p.96)",
+    "verified_against": "context/src/nprm_section_index.md (VERIFIED) §1010.930(e)(5)/(e)(2)",
+    "e5_text_paraphrase": "payment 'subject to amounts available in FinCEN's Financial Integrity Fund'; if insufficient, paid 'when amounts become available'; FinCEN 'prioritizes outstanding payments at its discretion'; NO prioritization rule and NO deferral-length cap in rule text",
+    "e2_text_paraphrase": "before payment, WB signs confidentiality agreement and, 'in appropriate cases', an 'advance or amortizing payment agreement' — NPRM anticipates Fund shortfalls / installments",
+    "statutory_base": "31 U.S.C. 5323(b)"
+  },
+
+  "anchor_verifications": [
+    {"claim": "NPRM (e)(5) defers payment 'when amounts become available' + discretionary unpublished prioritization, no ordering rule", "status": "confirmed", "source": "nprm_section_index.md (VERIFIED) §1010.930(e)(5); PDF p.99"},
+    {"claim": "FinCEN statute HAS a $300M cap (NOT in rule; in statute)", "status": "confirmed", "source": "31 U.S.C. 5323(b)(4)(A), Cornell LII law.cornell.edu/uscode/text/31/5323 — verbatim 'exceeds $300,000,000'"},
+    {"claim": "FinCEN statute HAS a shortfall-cure", "status": "confirmed", "source": "31 U.S.C. 5323(b)(4)(B), Cornell LII — verbatim 'an amount equal to the unsatisfied portion of the award'"},
+    {"claim": "CFTC $100M deposit trigger STILL operative (NOT raised to $300M)", "status": "confirmed", "source": "7 U.S.C. 26(g)(3)(A), Cornell LII law.cornell.edu/uscode/text/7/26 — verbatim 'exceeds $100,000,000'"},
+    {"claim": "S.2500 (raise to $300M) UNENACTED; died with 118th Congress", "status": "confirmed", "source": "congress.gov/bill/118th-congress/senate-bill/2500; GovTrack; only emergency CR extensions (Dec 2024; Mar 2025 thru 9/30/2025) passed"},
+    {"claim": "Any framing that the CFTC cap was 'raised to $300M' is WRONG", "status": "refuted", "source": "Statute still $100,000,000 (Cornell LII, 7 U.S.C. 26(g)(3)(A))"},
+    {"claim": "SEC $300M cap + (g)(3)(B) shortfall-cure", "status": "confirmed", "source": "15 U.S.C. 78u-6(g)(3)(A)(i)/(B), Cornell LII law.cornell.edu/uscode/text/15/78u-6 — verbatim 'exceeds $300,000,000'"}
+  ],
+
+  "cftc_primary_source_facts": {
+    "source": "CFTC FY2025 Agency Financial Report (audited), www.cftc.gov/media/13096/2025AFR; FY2024 CPF Report to Congress",
+    "cap_quote_verbatim": "No eligible collections were transferred into the Fund during FY 2025 because the available balance of the Fund did not fall below $100,000,000.",
+    "cpf_fund_statement_as_of_2025_09_30": {
+      "cite_as": "AFR Note 12 'Funds from Dedicated Collections' (p.57) / Note 8 — NOT 'the Balance Sheet'",
+      "total_assets": 260546777,
+      "liability_for_whistleblower_awards": 399675304,
+      "total_net_position": -142331082,
+      "beginning_cumulative_results_of_operations": 216716950,
+      "entity_wide_balance_sheet_net_position_DO_NOT_CONFLATE": 56294992,
+      "note8_qualifier": "$399.7M is a BOOKED liability for awards already formally notified; wholly-speculative future claims separately disclosed at $0 to $997,651,224 and EXCLUDED; deficit partly a timing/funding-mismatch artifact (sanctions collected prior year, swept by Treasury, 'paid as future collections become available')"
+    },
+    "award_collapse": {
+      "FY2024_apps_granted": 15,
+      "FY2024_award_dollars_text": "over $42 million",
+      "FY2024_source_verbatim": "granted 15 applications totaling over $42 million in award payments (FY24 CPF Report to Congress)",
+      "FY2025_award_orders": 2,
+      "FY2025_apps_granted": 3,
+      "FY2025_award_dollars_text": "about $5 million",
+      "FY2025_source_verbatim": "issued two award orders granting three applications. The awards totaled about $5 million (FY2025 AFR)",
+      "fewest_since_2016_NOTE": "SECONDARY characterization (Whistleblower Partners LLP / whistleblowersblog.org), NOT audited-AFR text — attribute accordingly"
+    },
+    "intake_FY2025": {"form_tcrs": 1697, "form_wb_apps": 203, "note": "intake/payout divergence — strong intake, collapsed awards"},
+    "disbursement_FY2025": {
+      "total_disbursed": 14347545,
+      "new_open_pending": 4618643,
+      "carried_over_from_FY2024_accounts_payable": 9728902,
+      "verbatim": "disbursed $14,347,545 ... which primarily consisted of $4,618,643 ... and $9,728,902 from accounts payable at the end of FY 2024",
+      "interpretation": "deferred payment literally spilling across fiscal years"
+    }
+  },
+
+  "sec_comparator_facts": {
+    "fund": "Investor Protection Fund",
+    "statute": "15 U.S.C. 78u-6(g)(3)(A)(i) ($300M cap) + (g)(3)(B) (shortfall-cure)",
+    "fy2025_wb_payouts_text": ">$60 million",
+    "fy2025_payouts_status": "secondary source (Phillips & Cohen); not load-bearing",
+    "distinctive": "SEC's $300M cap EQUALS FinCEN's; SEC's (g)(3)(B) cure EQUALS FinCEN's (b)(4)(B). SEC is NOT out-featuring FinCEN on dollars. SEC's relevant distinctive for this comment is annual-report TRANSPARENCY of balance + payouts."
+  },
+
+  "db_characterization": {
+    "db": "02build/wb.db (FROZEN, read-only)",
+    "role": "descriptive direction-confirmation ONLY — NOT a source of Fund dollars",
+    "cftc_orders_award_determination_docs_by_fy": {"2014": 1, "2016": 2, "2020": 2, "2021": 3, "2022": 1, "2023": 1, "2024": 7, "2025": 1},
+    "db_undercount_caveat": "cftc_orders counts only JSON results='Granted' order DOCUMENTS (excludes 'mixed'/application-level) — UNDERCOUNTS grants vs annual reports; use annual reports for counts",
+    "cftc_claimant_outcomes_n507": {"awarded": 72, "denied": 422, "mixed": 13},
+    "cftc_orders_sanctions_collected_fill": "2/148 (heavy redaction — DB CANNOT quantify dollar throughput)",
+    "cftc_claimants_award_dollar_nonnull": "1 row only (No.24-WB-03, $4,247.22)"
+  },
+
+  "proposed_fix": [
+    "1. Write a prioritization RULE into (e)(5): FIFO by final-determination date + deferral-length cap + anonymity-neutral hardship tie-breaks (replace 'at its discretion').",
+    "2. Require periodic Fund-balance + outstanding-obligation disclosure (mirror CFTC AFR + SEC annual-report transparency).",
+    "3. Do NOT propose adding a cap or shortfall-cure — FinCEN's statute (5323(b)(4)(A)/(B)) already has both, matching SEC."
+  ],
+
+  "verdicts": {
+    "claim1_cftc_100M_still_operative_S2500_unenacted": "holds",
+    "claim2_cftc_cpf_negative_net_position_142M": "holds (cite Note 12/Note 8 CPF, NOT entity Balance Sheet)",
+    "claim3_cftc_award_collapse_and_carryover": "holds ('fewest since 2016' is secondary, attribute)",
+    "claim4_SEC_higher_FinCEN_has_neither": "does not hold — FinCEN statute matches SEC ($300M cap + cure); the load-bearing problem is the RULE-level prioritization, not the dollars"
+  },
+
+  "caveats": [
+    "Descriptive, not causal: CFTC FY2025 collapse co-occurs with funding volatility; NOT claiming $100M cap caused it (intake high; processing/staffing confound).",
+    "Comparator: CFTC's $100M cap is LOWER than FinCEN's $300M; FinCEN better-positioned on dollars; CFTC shows deferred/queued payment is a real failure mode, not equal exposure.",
+    "Frozen DB cannot measure Fund dollars (sanctions_collected 2/148) and undercounts grants; all fund facts from CFTC AFR/annual reports + SEC/FinCEN statutes.",
+    "Do NOT cite '$212.7M' (no audited line item matches; closest is beginning CRO $216,716,950) — cite 9/30/2025 audited $260.5M/$399.7M/-$142.3M.",
+    "Do NOT quote 'self-replenishing' as statutory text — it is a characterization.",
+    "FinCEN Fund new/untested; argument is design-anticipatory.",
+    "SEC FY2025 >$60M payout is a secondary source; not load-bearing."
+  ],
+
+  "related_questions": [
+    "fincen_amortizing_agreement_terms — (e)(2) installment agreement has no disclosed terms (interest/max period/default remedy); contestable unspecified surface.",
+    "fincen_payment_timeliness_disclosure — no NPRM provision requires publishing latency/pending-liability stats; contrast CFTC AFR / SEC annual report as enforceable-reporting model."
+  ],
+
+  "primary_sources": [
+    "31 U.S.C. 5323(b)(4)(A)/(B) — law.cornell.edu/uscode/text/31/5323 (FinCEN $300M cap + shortfall-cure)",
+    "7 U.S.C. 26(g)(3)(A)/(B) — law.cornell.edu/uscode/text/7/26 (CFTC $100M cap + cure)",
+    "15 U.S.C. 78u-6(g)(3)(A)/(B) — law.cornell.edu/uscode/text/15/78u-6 (SEC $300M cap + cure)",
+    "CFTC FY2025 Agency Financial Report (audited) — www.cftc.gov/media/13096/2025AFR",
+    "CFTC FY2024 CPF Report to Congress — '15 applications totaling over $42 million'",
+    "congress.gov/bill/118th-congress/senate-bill/2500 (S.2500, died with 118th Congress)",
+    "context/src/nprm_section_index.md — §1010.930(e)(5)/(e)(2); PDF p.99/96/66"
+  ]
+}
