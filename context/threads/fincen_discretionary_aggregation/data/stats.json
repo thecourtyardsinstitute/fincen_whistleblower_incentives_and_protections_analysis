@@ -1,0 +1,85 @@
+{
+  "thread": "fincen_discretionary_aggregation",
+  "type": "comment",
+  "cfr_section": "31 CFR 1010.930(a)(3)(iii)",
+  "rfc_number": "§IV RFC #2",
+  "generated": "2026-05-29",
+  "argument_class": "NPRM-design + comparator (textual/legal); DB contributes descriptive prevalence + a negative (capability-gap) finding. NOT causal.",
+
+  "design_contrast": {
+    "fincen_verbatim_a3iii": "FinCEN MAY treat as a single covered action any two or more judicial or administrative actions that (A) arise out of substantially the same facts, (B) are successfully enforced at substantially the same time, and (C) may individually result in monetary sanctions less than $1,000,000 each, but which collectively result in monetary sanctions exceeding $1,000,000.",
+    "fincen_verb": "may (discretionary, not by rule)",
+    "fincen_gate": "two restrictive conjuncts (A same facts AND B successfully enforced at substantially the same time); (C) is a descriptive carve-out identifying the sub-$1M population, not a third hurdle",
+    "fincen_threshold": "$1,000,000 covered-action threshold ((a)(3)) is statutory (31 U.S.C. 5323(a)(1)), flat/un-indexed",
+    "sec_verbatim_d1": "the Commission WILL treat as a Commission action two or more administrative or judicial proceedings brought by the Commission if these proceedings arise out of the same nucleus of operative facts",
+    "sec_verbatim_d2": "the Commission WILL DEEM as part of the Commission action ... any subsequent Commission proceeding that, individually, results in a monetary sanction of $1,000,000 or less, and that arises out of the same nucleus of operative facts",
+    "sec_verb": "will (mandatory, by rule)",
+    "sec_gate": "single-prong (same nucleus of operative facts); no 'same time' requirement; plus explicit sub-$1M deeming",
+    "sec_adoption": "by-rule aggregation adopted 2011, Release 34-64545, to combine smaller related actions into one compensable action (expand award availability)"
+  },
+
+  "db_quant": {
+    "db_path": "02build/wb.db (opened read-only: file:...?mode=ro)",
+    "sec_orders_total_sanctions_collected_populated": "0 / 1011",
+    "cftc_orders_sanctions_collected_populated": "2 / 148 (both non-redacted, both sub-$1M: $290,000 and $240,000); still effectively cannot size the population (only 2 of 148 populated), and notably both populated values are sub-$1M",
+    "sec_orders_aggregate_award_dollar_populated": "32 / 1011",
+    "sec_claimants_award_dollar_non_null": "252 / 338 awarded (251 non-redacted)",
+    "sec_claimants_award_pct_non_redacted": "32",
+    "implied_sanction_backout": {
+      "method": "implied sanction = award_dollar / non-redacted award_pct, outcome='awarded'",
+      "n": 2,
+      "cases": [
+        {"id": 2605, "award_dollar": 1000000, "award_pct": 0.30, "implied_sanction": 3333333},
+        {"id": 3060, "award_dollar": 600000, "award_pct": 0.30, "implied_sanction": 2000000}
+      ],
+      "both_exceed_1M": true,
+      "conclusion": "uninformative on the sub-$1M tail; n=2 is the genuine ceiling"
+    },
+    "multi_action_prevalence": {
+      "covered_action_count_gt_1": "484 / 1011 (47.9%)",
+      "has_related_action_eq_1": "375 / 1011 (37.1%)",
+      "interpretation": "sizes HOW OFTEN multi-action enforcement occurs (~half of SEC orders), NOT how often components are sub-$1M; positive descriptive evidence the 'may'-gate would routinely bite"
+    },
+    "irs_annual_stats": "FY2015-2024 aggregate proceeds only; no per-action sizes",
+    "negative_finding": "The DB CANNOT size the sub-$1M covered-action population for SEC, CFTC, or BSA. SEC sanction-size col is 0/1011; CFTC sanctions_collected is only 2/148 (and, tellingly, both populated values are sub-$1M: $290,000 and $240,000). With only 2 of 148 CFTC sanction figures present, the distribution is still unmeasurable. This negative finding drives the comment to lean on design contrast + FinCEN's in-rule (a)(3)(iii)(C) concession + a data-request ASK."
+  },
+
+  "anchor_verifications": [
+    {"claim": "31 CFR 1010.930(a)(3)(iii) makes aggregation DISCRETIONARY ('FinCEN may treat as a single covered action')", "status": "confirmed", "source": "NPRM PDF p.87 verbatim codified text (91 FR 16328; FederalRegister.gov doc 2026-06271); cross-confirmed nprm_section_index.md lines 52,63,205"},
+    {"claim": "(a)(3)(iii)(C) expressly contemplates component actions that 'individually result in monetary sanctions less than $1,000,000 each' (in-rule acknowledgment of sub-$1M actions; a descriptive carve-out, not a third gate)", "status": "confirmed", "source": "NPRM PDF p.87 verbatim codified text"},
+    {"claim": "The $1,000,000 covered-action threshold is flat/un-indexed in this rule (statutory; no inflation indexing provision)", "status": "confirmed", "source": "NPRM PDF p.86 (a)(3) 'monetary sanctions exceeding $1,000,000'; nprm_section_index.md lines 64, 228; statute 31 U.S.C. 5323(a)(1)"},
+    {"claim": "FinCEN §IV RFC #2 invites comment on whether 'substantially the same time'/factors should govern aggregation", "status": "confirmed", "source": "NPRM PDF p.47; nprm_section_index.md line 169"},
+    {"claim": "SEC Rule 17 CFR 240.21F-4(d)(1) aggregates related actions BY RULE using mandatory 'will treat' (single same-nucleus prong)", "status": "confirmed", "source": "PRIMARY CFR via Cornell LII https://www.law.cornell.edu/cfr/text/17/240.21F-4 — verbatim 'the Commission will treat ... if these proceedings arise out of the same nucleus of operative facts'"},
+    {"claim": "SEC 21F-4(d)(2) 'will deem' subsequent proceedings 'individually ... $1,000,000 or less' into the action", "status": "confirmed", "source": "PRIMARY CFR via Cornell LII; corroborated by eCFR snippet"},
+    {"claim": "SEC adopted by-rule aggregation in 2011 to make awards available in more cases", "status": "confirmed", "source": "SEC adopting release 34-64545 (2011), https://www.sec.gov/files/rules/final/2011/34-64545.pdf"},
+    {"claim": "FinCEN PREAMBLE quantitative concession that 'many BSA enforcement actions fall below $1M'", "status": "unverifiable", "source": "NOT LOCATED in full 319KB FR raw text (GPO). 'below $1' = 0 sizing hits; no percentage/count. Only acknowledgments: codified (a)(3)(iii)(C) AND a conditional/illustrative preamble restatement at p.16332-33 ('would include instances when ... may individually result in monetary sanctions less than $1,000,000 each ... For example ... each with total sanctions of $500,000'). nprm_section_index.md lines 64/205 carry the phrase with NO page-cite — an unsourced analyst inference; do NOT cite. Any % is a LEAD."}
+  ],
+
+  "refutable_claims_verdicts": [
+    {"claim": "(a)(3)(iii) discretionary 'may' + conjunctive gate incl. WB-uncontrollable 'same time' prong", "verdict": "survives", "reframe": "(C) is descriptive carve-out, not a 3rd gate → 'two-part restrictive gate (A facts AND B time)'"},
+    {"claim": "SEC 21F-4(d)(1) by-rule 'will treat ... same nucleus' + (d)(2) 'will deem' sub-$1M; mandatory, single-prong", "verdict": "survives", "reframe": "none; verified verbatim against two primary sources; contrast strengthened"},
+    {"claim": "wb.db CANNOT size sub-$1M population (0/1011 SEC, 2/148 CFTC with both populated values themselves sub-$1M; implied n=2 both >$1M)", "verdict": "survives", "reframe": "DB CAN show multi-action prevalence (count>1 = 484/1011 = 47.9%; related-action = 375/1011 = 37.1%) — added as positive descriptive evidence; 'cannot size sub-$1M tail' stays literally true (only 2 of 148 CFTC sanction figures populated)"},
+    {"claim": "NO verified FinCEN preamble 'many BSA <$1M' statistic; any % is a LEAD", "verdict": "survives", "reframe": "two acknowledgments (codified (C) + conditional preamble p.16332-33), neither sizes the population; index lines 64/205 are unsourced — do not cite"}
+  ],
+
+  "caveats": [
+    "DESIGN-CONTRAST thread, not quantitative-sizing. The DB CANNOT size the sub-$1M covered-action population (size cols 0/1011 SEC; only 2/148 CFTC populated, and both of those values are themselves sub-$1M; implied-sanction n=2, both >$1M).",
+    "Argument strength rests on two verbatim primary texts (FinCEN 'may' + 2-part gate vs SEC 'will' + same-nucleus) + FinCEN's own (a)(3)(iii)(C) concession. Textual/legal + descriptive, NOT causal.",
+    "Whether sub-$1M BSA actions are COMMON is contemplated by the rule's text but the distribution is unpublished data FinCEN holds — frame as a §VI 'better data' ASK, never a number we supply. Any external '% of BSA actions below $1M' is a LEAD.",
+    "The '$300M Financial Integrity Fund cap' is SEC's (15 U.S.C. 78u-6(g)(3)), NOT FinCEN's (FinCEN Fund has no stated cap); the '16379' worked-example cite is unverified.",
+    "$1M threshold is statutory (31 U.S.C. 5323(a)(1)) and not changeable by comment; the comment targets the discretionary AGGREGATION methodology (the lever FinCEN controls per RFC #2). Indexing is a secondary ask."
+  ],
+
+  "proposed_fix": [
+    "Replace 'may treat' with 'will/shall treat' in (a)(3)(iii) (mirror SEC 21F-4(d)(1)).",
+    "Drop WB-uncontrollable conjunct (B) 'successfully enforced at substantially the same time' in favor of SEC's single same-nucleus test; if a timing factor is kept, define a 12-month bright line (RFC #2).",
+    "Adopt SEC's deeming rule (21F-4(d)(2)): count subsequent same-facts sub-$1M proceedings toward/within the covered action.",
+    "Consider indexing the $1M threshold to inflation (secondary; statutory floor)."
+  ],
+
+  "follow_on_threads": [
+    "fincen_data_request_action_sizes",
+    "fincen_threshold_indexing",
+    "fincen_conjunctive_timing_prong"
+  ]
+}

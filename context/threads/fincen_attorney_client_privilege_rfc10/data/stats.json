@@ -1,0 +1,68 @@
+{
+  "thread": "fincen_attorney_client_privilege_rfc10",
+  "type": "comment",
+  "cfr_section": "1010.930(c)(5)(iv)(A)(1)",
+  "rfc_number": "§IV #10",
+  "framing": "DESCRIPTIVE, not causal; small-N analogy (IRS N=46). Privilege-comparison is textual/legal, not a DB finding.",
+  "irs_augmentation": {
+    "source_file": "context/threads/_augmentation/irs_legal_issue/extractions.jsonl",
+    "N": 46,
+    "cites_6103": {"count": 10, "pct": 0.217, "dockets": ["14106-10W","22231-12W","10683-13W","11099-13W","21276-13W","2181-15W","17985-19W","972-17W","7208-17W","8391-18W"]},
+    "cites_6103_outcomes": {"denied": 4, "procedural_win": 3, "mixed": 2, "remanded": 1, "note": "Reconciled to canonical wb.db irs_opinions.outcome. Docket 17985-19W (Rogers, 157 T.C. No. 3) is classified as remanded (abuse-of-discretion determination that 'cannot be upheld' = remand to the WBO); the DB is the source of record."},
+    "legal_issue_category_counts": {
+      "jurisdiction_determination": 11,
+      "collected_proceeds_threshold": 8,
+      "anonymity_sealing_6103": 7,
+      "timeliness_30day": 5,
+      "scope_standard_of_review": 5,
+      "abuse_of_discretion_merits": 3,
+      "mandatory_vs_discretionary": 2,
+      "summary_judgment_procedure": 2,
+      "collection_due_process": 1,
+      "section_6103_disclosure": 1,
+      "bankruptcy_stay": 1
+    },
+    "anonymity_sealing_6103": {"count": 7, "pct": 0.152},
+    "confidentiality_disputes_total": {"count": 8, "pct": 0.174, "note": "anonymity_sealing_6103 (7) + section_6103_disclosure (1)"},
+    "gatekeeping_privacy_mechanics": {"count": 23, "components": {"jurisdiction": 11, "timeliness": 5, "anonymity": 7}, "note": "Turn on machinery rather than award merits."},
+    "attorney_client_privilege_holdings": {"count": 0, "method": "regex over all text fields for attorney-client / work product / privilege → 0 hits", "implication": "Corpus CANNOT quantify attorney-client-privilege litigation frequency; 6103 is taxpayer-privacy, a DIFFERENT mechanism. Evidence of confidentiality SALIENCE only."}
+  },
+  "anchor_verifications": [
+    {"claim": "RFC #10 anchors to (c)(5)(iv)(A)(1) and asks whether the privilege exclusion balances privilege vs chilling WBs", "status": "confirmed", "source": "NPRM PDF p.48 (RFC) + p.26 (provision); 91 FR 16328; nprm_section_index.md lines 79/82/177"},
+    {"claim": "FinCEN's privilege exclusion is NOT required by statute; purpose is to avoid incentivizing privilege breach", "status": "confirmed", "source": "NPRM PDF p.26 verbatim"},
+    {"claim": "FinCEN ADDS 'or a similar legal concept provided for under foreign law' (broader than SEC, which is purely domestic)", "status": "confirmed", "source": "Federal Register full-text XML 2026-06271 + the live FR page; SEC 21F-4(b)(4)(i) has no foreign-law analog (Cornell LII)"},
+    {"claim": "FinCEN's 'otherwise permitted by applicable Federal or state law and/or attorney conduct rules' is NARROWER than SEC's '§205.3(d)(2)…or otherwise'", "status": "REFUTED", "source": "Genus-vs-species: FinCEN names the genus that subsumes SEC's species; §205.3(d)(2) is SEC-specific Part 205 (no FinCEN analog). Do NOT assert a missing escape valve."},
+    {"claim": "SEC 21F-4(b)(4)(vi) derivative exclusion carries two carve-backs ('not excluded from that person's use' + 'violations involving that person')", "status": "confirmed", "source": "govinfo + Cornell LII; FinCEN (A)(4) as indexed (nprm_section_index.md line 79) does NOT surface them — OPEN verbatim-text item"},
+    {"claim": "SEC adopting release: facts don't become privileged merely because counsel was consulted", "status": "confirmed", "source": "SEC final rule 34-64545 (2011)"},
+    {"claim": "FinCEN (a)(8)(iii) 'any other publicly available source' is a FinCEN ADDITION beyond 31 U.S.C. 5323(a)(3)(C)", "status": "confirmed", "source": "NPRM PDF p.10 verbatim; nprm_section_index.md line 66"},
+    {"claim": "IRS WB litigation frequency for attorney-client privilege specifically", "status": "unverifiable", "source": "IRS N=46 corpus has ZERO attorney-client-privilege holdings; would require a broader docket pull (SEC OWB appeals / federal-court WB privilege rulings)"}
+  ],
+  "comparator": {
+    "sec_rule": "17 CFR 240.21F-4(b)(4)(i)-(vi)",
+    "sec_release": "34-64545 (2011)",
+    "structure": "FinCEN (c)(5)(iv)(A)(1)-(4) is a near-1:1 port of SEC (b)(4)(i),(ii),(iv),(vi) PLUS the anti-evasion (A)(4).",
+    "material_differences": [
+      "FinCEN ADDS foreign-privilege concept (broader, unguided).",
+      "FinCEN (A)(4) as indexed lacks SEC (b)(4)(vi)'s two carve-backs (open verbatim item).",
+      "SEC framed as exclusion from 'independent knowledge'; FinCEN framed inside an ineligibility BAR (c)(5)."
+    ],
+    "non_difference": "FinCEN's 'otherwise permitted' safe harbor is NOT narrower than SEC's (refuted)."
+  },
+  "proposed_fix": [
+    "Define/cabin 'similar legal concept provided for under foreign law' so non-U.S. WBs know ex ante which doctrines disqualify.",
+    "Import SEC's two derivative carve-backs verbatim into (A)(4).",
+    "Clarify (per 34-64545) that facts aren't privileged merely because counsel was consulted."
+  ],
+  "fp_posture": "medium",
+  "caveats": [
+    "Descriptive not causal; small N (IRS=46).",
+    "IRS §6103 evidence is an ANALOGY (taxpayer-privacy, not attorney-client privilege) — confidentiality SALIENCE only; corpus has zero privilege holdings.",
+    "Verbatim (A)(1) re-anchored to live FR XML; local web-print PDF body text does not extract reliably.",
+    "(A)(4) carve-back omission is an OPEN verbatim-text item; if FinCEN embeds equivalents, drop that angle.",
+    "'narrower safe harbor' argument DROPPED as refuted."
+  ],
+  "reproducible_commands": [
+    "python over extractions.jsonl: Counter(legal_issue_category); sum(cites_6103); outcome split of cites_6103 rows; regex 'attorney.client|work.?product|privilege' over all string values (0 hits).",
+    "Anchor verify: live FR XML 2026-06271 for (c)(5)(iv)(A)(1) verbatim; https://www.law.cornell.edu/cfr/text/17/240.21F-4 for SEC (b)(4)(i)-(vi); https://www.sec.gov/files/rules/final/2011/34-64545.pdf for the consult-an-attorney language."
+  ]
+}

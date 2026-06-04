@@ -1,0 +1,50 @@
+{
+  "_what": "Primary-source comparator: does each federal whistleblower program pair its filing/award-claim or review deadline with a good-cause / equitable-tolling / waiver valve? Built by the goodcause-comparator workflow (2026-06-01), primary-source verified.",
+  "_throughline": "All four programs FinCEN modeled on pair their deadline with a good-cause/tolling valve. SEC and CFTC are the DIRECT analogues (award-claim deadline expressly waivable). IRS and DOL show the field-wide principle (their whistleblower deadlines are non-jurisdictional and equitably tollable), though their tollable deadlines are review/complaint deadlines, not the award-claim deadline. FinCEN's proposed sec.1010.930(d) alone provides no valve of any kind.",
+  "programs": [
+    {
+      "program": "SEC Regulation 21F",
+      "deadline": "90 calendar days from Notice of Covered Action to file the award claim",
+      "deadline_cite": "17 CFR 240.21F-10(b)(1)",
+      "valve": "explicit rule",
+      "valve_cite": "17 CFR 240.21F-8(a)",
+      "valve_verbatim": "the Commission may, in its sole discretion, waive any of these procedures based upon a showing of extraordinary circumstances.",
+      "is_direct_analogue": true,
+      "adopting_release": "Release No. 34-64545, 76 FR 34300 (June 13, 2011): the filing deadline 'serves important programmatic interests and will be typically enforced'; the Commission does 'not expect to routinely exercise such exemptive authority to waive the requirements under Rules 21F-10(a) and (b)'; relief requires circumstances beyond the claimant's control and filing as soon as practicable.",
+      "source": "https://www.law.cornell.edu/cfr/text/17/240.21F-8 ; https://www.ecfr.gov/current/title-17/section-240.21F-8"
+    },
+    {
+      "program": "CFTC Whistleblower (CEA sec.23; 17 CFR Part 165)",
+      "deadline": "90 calendar days from Notice of Covered Action / final judgment in a Related Action to file the award claim",
+      "deadline_cite": "17 CFR 165.7(b)",
+      "valve": "explicit rule (broader text than SEC)",
+      "valve_cite": "17 CFR 165.5(c)",
+      "valve_verbatim": "The Commission may, in its sole discretion, waive any procedural requirements based upon a showing of extraordinary circumstances.",
+      "is_direct_analogue": true,
+      "scope_caveat": "Text reaches 'any procedural requirements'; no published authority squarely confirms the 90-day deadline is treated as a waivable 'procedural requirement', but by its terms it is at least as protective as SEC 21F-8(a).",
+      "source": "https://www.law.cornell.edu/cfr/text/17/165.5"
+    },
+    {
+      "program": "IRS Whistleblower (26 U.S.C. 7623)",
+      "deadline": "30 days to petition the U.S. Tax Court for review of an award determination",
+      "deadline_cite": "26 U.S.C. 7623(b)(4)",
+      "valve": "equitable tolling (binding precedent) -- deadline is non-jurisdictional",
+      "valve_cite": "Boechler, P.C. v. Commissioner, 596 U.S. 199 (2022) (unanimous); Myers v. Commissioner, 928 F.3d 1025 (D.C. Cir. 2019)",
+      "valve_verbatim": "26 U.S.C. 7623(b)(4): 'Any determination regarding an award under paragraph (1), (2), or (3) may, within 30 days of such determination, be appealed to the Tax Court (and the Tax Court shall have jurisdiction with respect to such matter).' Held non-jurisdictional and subject to equitable tolling (diligent pursuit + extraordinary circumstances beyond claimant's control).",
+      "is_direct_analogue": false,
+      "scope_caveat": "This is the Tax-Court REVIEW deadline, not the award-claim filing deadline; shows the field-wide principle, applied stringently (tolling denied on remand, T.C. June 12, 2025).",
+      "source": "https://www.supremecourt.gov/opinions/21pdf/20-1472_6j37.pdf ; https://www.law.cornell.edu/uscode/text/26/7623"
+    },
+    {
+      "program": "DOL-administered AMLA anti-retaliation",
+      "deadline": "90 days after the alleged retaliation to file a complaint with the Secretary of Labor",
+      "deadline_cite": "31 U.S.C. 5323(g)(2)(A) via 49 U.S.C. 42121(b)(1); 29 CFR 1992.103",
+      "valve": "explicit regulation + case law -- deadline is non-jurisdictional and tollable",
+      "valve_cite": "29 CFR 1992.103(d)",
+      "valve_verbatim": "The time for filing a complaint may be tolled or equitably modified for reasons warranted by applicable case law.",
+      "is_direct_analogue": false,
+      "scope_caveat": "This is the anti-retaliation COMPLAINT deadline, not the award-claim deadline; OSHA recognizes four standard tolling scenarios; applied narrowly (Xanthopoulos v. DOL, 991 F.3d 823 (7th Cir. 2021)).",
+      "source": "https://www.osha.gov/laws-regs/regulations/standardnumber/1992/1992.103 ; https://www.law.cornell.edu/uscode/text/49/42121"
+    }
+  ]
+}

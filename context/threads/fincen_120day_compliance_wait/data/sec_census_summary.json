@@ -1,0 +1,237 @@
+{
+ "census_awarded": 338,
+ "is_csiii_floor": 15,
+ "is_csiii_pct": 4.4,
+ "basis": {
+  "B_audit_compliance_principal_duties": 8,
+  "A_officer_director_trustee_partner": 6,
+  "A_internal_process_learner": 1
+ },
+ "role_class": {
+  "unclear_redacted": 287,
+  "other_employee_non_compliance": 11,
+  "audit_compliance_personnel": 8,
+  "officer_director_trustee_partner": 6,
+  "outsider_third_party": 25,
+  "internal_process_learner": 1
+ },
+ "exception_signal": {
+  "none_mentioned": 320,
+  "120day_internal_vC": 15,
+  "injury_vA": 1,
+  "excluded_then_restored_unspecified": 1,
+  "impede_vB": 1
+ },
+ "applied_delay": 41,
+ "applied_culpability": 22,
+ "orders_mention_21F4b4": 18,
+ "verify_flagged_n": 64,
+ "verify_verdicts": {
+  "confirmed": 51,
+  "partial": 10,
+  "overturned": 3
+ },
+ "verify_confirmed_csiii": 15,
+ "false_neg_n": 32,
+ "false_neg_overturned": 1,
+ "exception_signal_cases": [
+  {
+   "sid": "34-100025",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Tip prompted the opening of the investigation and Claimant thereafter provided continuing assistance to the staff; ~$2.4",
+   "one": "Compliance/internal-audit principal-duties employee whose info was presumptively excluded under 21F-4(b)(4)(iii)(B) but restored via the (b)(4)(v)(C) 120-day-in",
+   "q": "Because Claimant's primary responsibilities included Redacted ... Rule 21F-4(b)(4)(iii)(B) ... 'An employee whose principal duties involve compliance or interna",
+   "conf": "high"
+  },
+  {
+   "sid": "34-100392",
+   "label": "Joint Claimants",
+   "role": "officer_director_trustee_partner",
+   "exc": "injury_vA",
+   "awd": null,
+   "val": "Timely alerted SEC to misconduct which prompted opening of the investigation; provided significant ongoing assistance to",
+   "one": "Joint Claimants include an officer/attorney of the Company who fell into the 21F-4(b)(4)(iii)(A) officer exclusion but was RESTORED to eligibility via the (b)(4",
+   "q": "the CRS also preliminarily determined that while [Claimant] fell into the officer exclusion under Exchange Act Rule 21F-4(b)(4)(iii)(A) because they were the [R",
+   "conf": "high"
+  },
+  {
+   "sid": "34-100818",
+   "label": "Claimant 2",
+   "role": "officer_director_trustee_partner",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Information played a more significant role in the investigation: expanded the investigation, provided important informat",
+   "one": "Officer within the 21F-4(b)(4)(iii)(A) exclusion who satisfied the 120-day (v)(C) exception by reporting internally and waiting >120 days; high-value tip expand",
+   "q": "While Claimant 2 falls within the officer exclusion under Rule 21F-4(b)(4)(iii)(A), Claimant 2 satisfies the 120-day exception under Rule 21F-4(b)(4)(v) because",
+   "conf": "high"
+  },
+  {
+   "sid": "34-102433",
+   "label": "Joint Claimants",
+   "role": "officer_director_trustee_partner",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Information was significant: it alerted Enforcement staff to the misconduct and prompted the opening of the Covered Acti",
+   "one": "Two senior officers who oversaw and executed the misconduct for ~2 years still received an award (~$1M) because they satisfied the 21F-4(b)(4)(v)(C) 120-day-aft",
+   "q": "Although Joint Claimants were officers and learned some of their information from others, Joint Claimants satisfy the 120-day exception under Rule 21F-4(b)(4)(v",
+   "conf": "high"
+  },
+  {
+   "sid": "34-102746",
+   "label": "Claimant 1",
+   "role": "officer_director_trustee_partner",
+   "exc": "excluded_then_restored_unspecified",
+   "awd": 1100000,
+   "val": "Alerted staff to potential violations and caused the staff to open the investigation; close nexus to charges; ongoing as",
+   "one": "Officer (prong A) whose 21F-4(b)(4)(iii)(A)/(B) exclusion was expressly analyzed but NOT applied because the SEC found the info came from his/her own personal o",
+   "q": "Claimant 1 served as an officer at the time Claimant 1 obtained the information he/she reported... Rule 21F-4(b)(4)(iii)(A) would not exclude Claimant 1... beca",
+   "conf": "high"
+  },
+  {
+   "sid": "34-103472",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Voluntarily helped alert staff to the misconduct and provided ongoing assistance that resulted in the Covered Action; bo",
+   "one": "Compliance/audit principal-duties insider (prong B) whose eligibility was RESTORED only by the SEC's 21F-4(b)(4)(v)(C) 120-day internal-report exception; report",
+   "q": "While Claimant 1's principal duties involved [Redacted] responsibilities, see Exchange Act Rule 21F-4(b)(iii)(B), the record supports the conclusion that Claima",
+   "conf": "high"
+  },
+  {
+   "sid": "34-103833",
+   "label": "Claimant",
+   "role": "unclear_redacted",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Voluntarily provided original information that caused staff to open the investigation; information closely tracked the C",
+   "one": "Single awarded claimant whose role is redacted; reported internally >120 days before the SEC submission (21F-4(b)(4)(v)(C) signal) yet still penalized for ~36-m",
+   "q": "(2) Claimant was [Redacted] ... although Claimant raised concerns internally, the record supports the conclusion that the Company had no intention of addressing",
+   "conf": "high"
+  },
+  {
+   "sid": "34-103876",
+   "label": "Joint Claimants",
+   "role": "officer_director_trustee_partner",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Joint Claimants timely alerted Commission staff to the misconduct, which prompted the opening of the investigation; cert",
+   "one": "Three Joint Claimants treated as one whistleblower; at least one was a former officer/director whose 21F-4(b)(4)(iii)(A) officer-exclusion was expressly engaged",
+   "q": "these Joint Claimants are not excluded from award eligibility by virtue of the officer/director exclusion of Exchange Act Rule 21F-4(b)(4)(iii)(A)... the Joint ",
+   "conf": "high"
+  },
+  {
+   "sid": "34-72947",
+   "label": "Claimant",
+   "role": "unclear_redacted",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Information voluntarily provided constituted original information that led to the successful enforcement of the Covered ",
+   "one": "Awarded 20% claimant whose specific role is redacted ('capacity as Redacted'); the order engages the 21F-4(b)(4)(iii)(B) compliance/internal-audit exclusion and",
+   "q": "Rule 21F-4(b)(4)(iii)(B) did not apply here to disqualify Redacted information from treatment as original information pursuant to the exception in Rule 21F-4(b)",
+   "conf": "high"
+  },
+  {
+   "sid": "34-74404",
+   "label": "Claimant",
+   "role": "officer_director_trustee_partner",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Voluntarily provided original information that led to the successful enforcement of the Covered Action; award $475,000-$",
+   "one": "Insider whose information was presumptively excluded under 21F-4(b)(4)(iii)(A) (prong A) but RESTORED via the (v)(C) 120-day-internal-report exception; exact su",
+   "q": "Rule 21F-4(b)(4)(iii)(A) did not apply here to disqualify Claimant's information ... pursuant to the exception in Rule 21F-4(b)(4)(v)(C) ... because Claimant re",
+   "conf": "high"
+  },
+  {
+   "sid": "34-88507",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Information was significant in refocusing the investigation on the violations ultimately charged; Claimant assisted staf",
+   "one": "Compliance/internal-audit principal-duties employee (FinCEN prong B) awarded $450,000 \u2014 exclusion under 21F-4(b)(4)(iii)(B) was lifted ONLY because the 21F-4(b)",
+   "q": "an exception applies if [a]t least 120 days have elapsed since you provided the information... Claimant first reported certain of the information to the firm's ",
+   "conf": "high"
+  },
+  {
+   "sid": "34-90656",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "impede_vB",
+   "awd": null,
+   "val": "Claimant met with Enforcement staff more than a dozen times, identified potential witnesses, aggressively attempted to r",
+   "one": "SEC audit/internal-audit principal-duties insider presumptively excluded under 21F-4(b)(4)(iii)(B) but RESTORED and awarded via the (b)(4)(v)(B) day-one 'impede",
+   "q": "Claimant became aware of the potential securities law violations in connection with Claimant's audit-related responsibilities ... such claimants may learn origi",
+   "conf": "high"
+  },
+  {
+   "sid": "34-92411",
+   "label": "Claimant",
+   "role": "unclear_redacted",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Alerted the Commission to securities law violations prompting the opening of a NEW investigation into the alleged conduc",
+   "one": "Insider/compliance-population claimant whose info triggered the 21F-4(b)(4) exclusion but was RESTORED via the (v)(C) 120-day-internal route (reported to superv",
+   "q": "Although Claimant [Redacted] and learned the information from [Redacted], we find that Claimant's information is not subject to [the] exclusion since Claimant f",
+   "conf": "high"
+  },
+  {
+   "sid": "34-92778",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Claimant 1 provided the most significant and comprehensive information that proved vital to the Covered Action plus extr",
+   "one": "Aggregate row for the three awarded claimants (Claimants 1-3), all of whom 'held compliance roles' and were each eligible ONLY because they satisfied the 21F-4(",
+   "q": "Although Claimants 1, 2, and 3 held compliance roles, they are each eligible for an award because they satisfy the 120-day exception under Exchange Act Rule 21F",
+   "conf": "high"
+  },
+  {
+   "sid": "34-94736",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Reported internally first, then provided info that significantly contributed to an existing investigation; helped stream",
+   "one": "Compliance-role employee, expressly restored to award eligibility via the SEC 21F-4(b)(4)(v)(C) 120-day-since-internal-report exception \u2014 the exact (c)(5)(iii) ",
+   "q": "Although the CRS found that Claimant held a compliance role, Claimant is eligible for an award because Claimant satisfies the 120-day exception under Exchange A",
+   "conf": "high"
+  },
+  {
+   "sid": "34-97879",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Highly significant, detailed information that alerted Enforcement staff to the underlying conduct and prompted opening o",
+   "one": "Compliance/internal-audit principal-duties employee (prong B) whose info was kept eligible ONLY because the SEC's 21F-4(b)(4)(v)(C) 120-day-after-internal-repor",
+   "q": "Rule 21F-4(b)(4)(iii)(B) ... 'whose principal duties involve compliance or internal audit responsibilities' ... did not apply here to disqualify Claimant\u2019s info",
+   "conf": "high"
+  },
+  {
+   "sid": "34-98235",
+   "label": "Claimant",
+   "role": "audit_compliance_personnel",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Compliance-role insider; reported internally first, then gave info to SEC that led to the opening of the investigation a",
+   "one": "Compliance-role insider expressly eligible only via Rule 21F-4(b) 120-day exception after reporting internally first \u2014 exactly the safety valve FinCEN's (c)(5)(",
+   "q": "Although Claimant held a compliance role, Claimant is eligible for an award because Claimant satisfies the 120-day exception under Exchange Act Rule 21F-4(b).",
+   "conf": "high"
+  },
+  {
+   "sid": "final-order-04072026",
+   "label": "Joint Claimants",
+   "role": "internal_process_learner",
+   "exc": "120day_internal_vC",
+   "awd": null,
+   "val": "Early, significant info that demonstrated the scope and severity of the violations AND that the Company's senior managem",
+   "one": "Sole AWARDED recipient in this order is 'Claimant 1' (referred to throughout as a single 'his/her', not joint claimants; the 'Joint Claimants' label appears to ",
+   "q": "Claimant 1 satisfies the 120-day exception under Exchange Act Rule 21F-4(b)(4)(v)(C) because Claimant 1 reported to the Commission more than 120 days after repo",
+   "conf": "medium"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "02build/wb.db sec_claimants (FROZEN)",
+  "outcome_distribution": {
+    "None": 16,
+    "awarded": 338,
+    "barred": 10,
+    "denied": 798
+  },
+  "denied_total": 798,
+  "denial_category": {
+    "None": 51,
+    "frivolous_bar": 5,
+    "no_nexus": 530,
+    "original_information_failed": 133,
+    "untimely": 70,
+    "voluntary_failed": 9
+  },
+  "originality_or_nexus_denials": 663,
+  "originality_or_nexus_share_of_denials": 0.831,
+  "notes": "no_nexus (530) = Rule 21F-4(c) 'led to successful enforcement' failure; original_information_failed (133) = Rule 21F-4(b)/(a)(8) originality failure. Together 663/798 = 83.1% of SEC denials. untimely=70 (8.8%). These are the SEC's OWN stated denial grounds (descriptive), independent of leakage-prone predictive/extracted features. SEC is a securities program -> descriptive, does not cleanly generalize to AML; framed as a cross-program contrast."
+}

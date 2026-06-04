@@ -1,0 +1,57 @@
+[project]
+name = "fincen-whistleblower-analysis"
+version = "0.1.0"
+description = "Federal Whistleblower Programs Comparative Database & Analysis"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx[http2]>=0.28",
+    "PyMuPDF>=1.25",
+    "playwright>=1.52",
+    "polars>=1.30",
+    "structlog>=25.1",
+    "tenacity>=9.1",
+    "tqdm>=4.67",
+    "click>=8.1",
+    "connectorx>=0.3",
+    "pyarrow>=19.0",
+    "easyocr>=1.7",
+    "torch>=2.12",
+    "beautifulsoup4>=4.14.3",
+    "python-dateutil>=2.9.0.post0",
+    "pydantic>=2.13.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3",
+    "pytest-asyncio>=1.0",
+    "ruff>=0.11",
+]
+
+# torch pinned to the CUDA 12.6 build so easyocr runs on the local NVIDIA GPU
+# (RTX 4060). Without this, uv resolves the +cpu wheel from PyPI and OCR runs
+# single-threaded on CPU. cu126 is the lowest CUDA index carrying torch 2.12 cp313.
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pipeline"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"

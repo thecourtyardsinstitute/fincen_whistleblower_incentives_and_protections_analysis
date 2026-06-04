@@ -1,0 +1,57 @@
+# Minimal .gitignore — track everything except true secrets + un-shippable junk.
+# Policy: gitignore only true secrets; the data, PDFs, DBs, and context all ship.
+
+# --- true secrets (NEVER ship) ---
+.env
+.env.*
+*.key
+*.pem
+
+# --- machine-specific / un-shippable (re-created via `uv sync`; venvs bake absolute paths) ---
+.venv/
+venv/
+
+# --- transient junk (not content) ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- live SQLite sidecar files (the .db itself is tracked; -wal/-shm are transient, checkpoint before push) ---
+# Ignored anywhere in the tree: a scratch copy of wb.db can leave orphan sidecars.
+*.db-wal
+*.db-shm
+
+# --- scratch / build artifacts (keep the repo clean) ---
+# Logs + run artifacts never belong in the tree: runner.sh logs to stdout; snapshots go to 99datastore/.
+*.log
+logs/
+01grab/*/logs/
+01grab/*/outputs/
+01grab/*/manifests/
+# Per-agency scratch dirs (probes, fetch caches, intermediate dumps)
+01grab/*/_run/
+01grab/*/_tmp_fetch/
+01grab/*/_test_download/
+01grab/*/_explore/
+01grab/ftc/html_cache/
+01grab/sec/_claimant_llm/
+01grab/**/llm_samples.jsonl
+# Build-layer + source-layer scratch (underscore-prefixed working files)
+02build/_*
+context/src/_*
+# Thread-local extraction intermediates (kept augmentation OUTPUTS do not start with "_")
+context/threads/*/data/_*
+**/_pdftext/
+**/_scratch_read/
+
+# Note: 02build/wb.db, 01grab/*/pdfs/, 99datastore/ (latest snapshot + manifest), context/**, and uv.lock
+# are intentionally TRACKED. Force-add with `git add -f` if needed.
+
+# ship the example contact-env template (real .env stays ignored)
+!.env.example

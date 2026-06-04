@@ -1,0 +1,80 @@
+{
+  "thread": "fincen_120day_compliance_wait",
+  "type": "comment",
+  "cfr_section": "31 CFR 1010.930(c)(5)(iii)",
+  "rfc_number": "§IV #4",
+  "db": {
+    "path": "02build/wb.db",
+    "access": "read-only (file:...?mode=ro)",
+    "table": "sec_claimants",
+    "verified_this_run": true
+  },
+  "denominators": {
+    "sec_claimants_total": 1162,
+    "outcome": {"awarded": 338, "denied": 798, "barred": 10, "null": 16}
+  },
+  "no_categorical_insider_bar": {
+    "barred_total": 10,
+    "barred_pct": 0.0086,
+    "barred_all_frivolous_bar": true,
+    "frivolous_bar_total": 15,
+    "frivolous_bar_by_outcome": {"barred": 10, "denied": 5},
+    "rule": "21F-8(e) (repeat frivolous applications)",
+    "insider_status_bars": 0,
+    "denial_taxonomy": {"null": 405, "no_nexus": 530, "original_information_failed": 133, "untimely": 70, "frivolous_bar": 15, "voluntary_failed": 9},
+    "status_exclusion_denials_textscan_floor": 5,
+    "status_exclusion_examples": ["claimant 2128 (21F-4(b)(4) compliance/internal-audit)", "claimant 2434 (21F-4(b)(4)(iii)(B) retained compliance firm)", "claimant 2435"],
+    "note": "untimely maps to the 90-day WB-APP deadline (21F-10), NOT a 120-day insider exclusion; no insider/status-WAIT denial category exists"
+  },
+  "factor_presence_among_awarded": {
+    "denominator": 338,
+    "internal_compliance_present": {"n": 93, "pct": 0.275},
+    "delay_present": {"n": 149, "pct": 0.441},
+    "culpability_present": {"n": 146, "pct": 0.432},
+    "internal_compliance_AND_culpability": {"n": 86, "pct": 0.254},
+    "internal_compliance_AND_culpability_AND_delay": {"n": 83, "pct": 0.246},
+    "ADVERSARIAL_VERDICT": "weakened — extraction artifact",
+    "ADVERSARIAL_NOTE": "factor_*_present fires on the verbatim 21F-6 factor-LIST RECITAL, not on applied findings. Of 93 ic-awardees: 0 have internal-compliance mention beyond the enumeration sentence; 16 have NULL factor_section_text yet flag set; 83/93 have ic+culpability+delay co-firing (criteria-list signature). DO NOT cite as a clean participation census or as causal. Demoted to qualitative corroboration that these populations appear in award orders and are paid."
+  },
+  "sql": {
+    "outcome_dist": "SELECT outcome, COUNT(*) FROM sec_claimants GROUP BY outcome;",
+    "barred_detail": "SELECT claimant_id, fiscal_year, denial_category FROM sec_claimants WHERE outcome='barred';",
+    "denial_taxonomy": "SELECT denial_category, COUNT(*) FROM sec_claimants GROUP BY denial_category;",
+    "frivolous_by_outcome": "SELECT outcome, COUNT(*) FROM sec_claimants WHERE denial_category='frivolous_bar' GROUP BY outcome;",
+    "factor_ic": "SELECT COUNT(*) FROM sec_claimants WHERE outcome='awarded' AND factor_internal_compliance_present=1;",
+    "factor_combo": "SELECT COUNT(*) FROM sec_claimants WHERE outcome='awarded' AND factor_internal_compliance_present=1 AND factor_culpability_present=1 AND factor_delay_present=1;"
+  },
+  "named_order_quotes": {
+    "release_105154_claimant_1994_awarded": {
+      "file": "final-order-04072026.pdf (File 2026-7)",
+      "fn12": "Claimant 1 satisfies the 120-day exception under Exchange Act Rule 21F-4(b)(4)(v)(C) because Claimant 1 reported to the Commission more than 120 days after reporting concerns internally.",
+      "senior_insider_delayed_but_paid": "a senior employee responsible for all [redacted] ... violations ... also unreasonably and substantially delayed in reporting to the Commission ... did not report ... until after leaving the Company"
+    },
+    "order_34_104139_claimant_2047_awarded": {
+      "positive_factor": "the inclusion of participation in internal compliance programs as a positive factor in determining the amounts of whistleblower awards",
+      "loophole_warning": "discouraging internal reporting and creating a loophole for future whistleblower retaliation"
+    }
+  },
+  "anchor_verifications": [
+    {"claim": "FinCEN 1010.930(c)(5)(iii) imposes a flat 120-day eligibility WAIT for (A) O/D/trustee/partner + internal-process learners and (B) audit/compliance personnel, clock from OBTAINING info", "status": "confirmed", "source": "NPRM PDF p.92 (FR p.16377-78) codified text; discussion p.24-25 (FR p.16335-36); cross-confirmed by VERIFIED nprm_section_index.md"},
+    {"claim": "Codified (c)(5)(iii) contains NO exceptions (no injury/impede/already-reported) — hard gate; next paragraph is (iv) Other bases for ineligibility", "status": "confirmed", "source": "NPRM PDF p.92-93; RFC #4 (PDF p.47) confirms by asking whether exceptions should be added"},
+    {"claim": "SEC 17 CFR 240.21F-4(b)(4)(v) provides THREE exceptions (A) substantial injury, (B) impede-investigation, (C) 120 days since internal report — restoring eligibility for excluded O/D/compliance/audit personnel", "status": "confirmed", "source": "https://www.law.cornell.edu/cfr/text/17/240.21F-4 (Cornell LII verbatim)"},
+    {"claim": "SEC 21F-4(b)(4)(vi) derivative carve-out", "status": "confirmed", "source": "https://www.law.cornell.edu/cfr/text/17/240.21F-4"},
+    {"claim": "RFC #4 requests comment on whether (c)(5)(iii) categories should be eligible WITHOUT the 120-day wait when needed to prevent injury/impeding", "status": "confirmed", "source": "VERIFIED nprm_section_index.md Part 3 §IV RFC #4 (PDF p.47); NPRM rationale p.25"},
+    {"claim": "SEC 120-day runs from internal reporting (audit committee/CLO/CCO/supervisor, or receipt where entity already aware); FinCEN 120-day runs from OBTAINING info", "status": "confirmed", "source": "SEC 21F-4(b)(4)(v)(C) (Cornell LII); FinCEN 1010.930(c)(5)(iii) (NPRM PDF p.92)"},
+    {"claim": "ecfr.gov direct fetch blocked (302 to unblock.federalregister.gov); Cornell LII mirror used as primary text", "status": "partial-VERIFY", "source": "WebFetch ecfr.gov 302'd; Cornell LII provided verbatim text. Pin to official eCFR/govinfo before ship for citation-grade precision."}
+  ],
+  "adversarial_summary": {
+    "claim1_no_exception_flat_gate": "survives",
+    "claim2_zero_insider_bars": "weakened (literal headline survives; SEC has a status EXCLUSION with escape valves, just not a flat WAIT)",
+    "claim3_large_paid_share": "weakened (factor flags = 21F-6 recital, not applied findings; demoted to qualitative)",
+    "claim4_clock_trigger_asymmetry": "survives"
+  },
+  "caveats": "DESCRIPTIVE, NOT CAUSAL. factor_*_present = order DISCUSSED/RECITED the 21F-6 factor, not applied. denial_category NULL for 405/1,162 rows -> taxonomy and status-exclusion count are FLOORS. OCR noise in denial_reason_text; keyword scans approximate, matched rows read by hand. IEEPA fund-flight is a legal/design argument from covered statutes (a)(4), NOT a DB-measured outcome. SEC CFR text via Cornell LII mirror. Thread is design+comparator; DB role is corroborating only.",
+  "follow_on_threads": [
+    "fincen_obtained_vs_reported_clock",
+    "fincen_ieepa_fund_flight_harm",
+    "fincen_internal_reporting_incentive",
+    "llm_reextraction_recited_vs_applied_21F6_factors"
+  ]
+}

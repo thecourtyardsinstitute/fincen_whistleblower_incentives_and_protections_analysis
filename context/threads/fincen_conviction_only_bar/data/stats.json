@@ -1,0 +1,111 @@
+{
+  "thread": "fincen_conviction_only_bar",
+  "type": "comment",
+  "position": "ENDORSE conviction-only bar (decline RFC #5 civil-liability broadening); NARROW FinCEN-added foreign-official + Congress/SRO categorical exclusions",
+  "cfr_section": "31 CFR 1010.930(c)(5)(i)(B) + (h)",
+  "rfc_number": "§IV #5",
+  "db": "02build/wb.db (opened read-only via sqlite3). FROZEN — query-only.",
+  "generated": "2026-05-29",
+
+  "sec": {
+    "total_claimants": 1162,
+    "outcomes": {"denied": 798, "awarded": 338, "null": 16, "barred": 10},
+    "barred_detail": {
+      "count": 10,
+      "all_denial_category": "frivolous_bar",
+      "rationale": "Rule 21F-8(e)/21F-4(c)/21F-3(a)(3) abuse-of-process summary dispositions (repeat frivolous applications, tips 'lacking a colorable connection', 'false and fictitious statements'). NONE is a culpability or conviction bar.",
+      "clarification": "these are frivolous/no-nexus bars, NOT culpability bars."
+    },
+    "convict_term_search": {
+      "denial_reason_text_LIKE_convict": 0,
+      "factor_section_text_LIKE_convict": 0,
+      "review_notes_LIKE_convict": 0,
+      "note": "0 rows across all 1,162 — SEC never narrates a conviction exclusion on record."
+    },
+    "adversarial_term_sweep": {
+      "terms": ["guilty","plea","sentenc","criminal","felony","21F-16","78u-6(c)(2)","ineligib","exclud","culpab","wrongdo","perpetrat","orchestrat","egregious","jeopardize"],
+      "result": "all dangerous hits dissolve on reading: 'criminal'(18 denied)=criminal action as subject of enforcement, not claimant convicted; '21F-16'(2)=threshold-calc rule; 'culpab'(5 denied)=quoted 21F-6 factor section, actual grounds voluntariness/originality/nexus; 'plea'(1)=substring in no-nexus denial. No hidden conviction/culpability bar."
+    },
+    "culpability_x_outcome": {
+      "factor_culpability_present_total": 156,
+      "awarded_culp1": 146,
+      "awarded_culp0": 192,
+      "denied_culp1": 7,
+      "denied_culp0": 791,
+      "barred_culp": 0,
+      "null_culp1": 3,
+      "denied_culp1_grounds": "all 7 are nexus/originality/voluntariness failures (e.g., produced only after subpoena; info already known) — NOT culpability-driven denials.",
+      "awarded_culp1_by_fy": {"2016":1,"2017":1,"2018":5,"2019":5,"2020":32,"2021":40,"2022":23,"2023":13,"2024":10,"2025":14,"2026":2},
+      "share_of_awardees_culp_flagged": "146/338 = 43%"
+    },
+    "rule_21F16_threshold_exclusion": {
+      "count": 2,
+      "claimant_ids": [2081, 3154],
+      "both_denied": true,
+      "both_factor_culpability_flag": 0,
+      "mechanism": "directed/planned/initiated wrongdoing -> firm sanctions excluded from $1M threshold count -> covered action drops below $1M -> ineligible. THRESHOLD-COUNTING rule, NOT a categorical culpability/conviction bar. n=2/1162=0.17%.",
+      "verbatim_2081": "Claimant 1 was... an active participant in the wrongdoing, instructing subordinates to carry out the scheme... Applying Rule 21F-16, the Commission will not take into account the monetary sanctions... the Covered Action does not meet the $1,000,000 threshold... we recommend that Claimant 1's claim be denied.",
+      "note": "Reframes claim 2 (culpability is not ONLY a haircut) but reinforces the broader thesis (categorical culpability exclusions barely used)."
+    }
+  },
+
+  "cftc": {
+    "total_claimants": 507,
+    "outcomes": {"denied": 422, "awarded": 72, "mixed": 13},
+    "barred_outcome_exists": false,
+    "factor_culpability_cited_rows": 1,
+    "factor_culpability_cited_outcome": "awarded",
+    "denial_reason_LIKE_convict": 0,
+    "load_bearing_point": "0 barred / 0 convict across 507 — culpability share is NOT load-bearing (only 1/507 populated; 506 NULL coverage)."
+  },
+
+  "combined": {
+    "claimants_two_programs": 1669,
+    "conviction_or_culpability_categorical_bars_on_record": 0,
+    "framing": "DESCRIPTIVE: two programs do not USE a culpability/conviction categorical bar in practice. NOT causal — no counterfactual that broadening would reduce tips."
+  },
+
+  "fincen_anchors_verified": {
+    "source": "context/src/nprm_section_index.md (VERIFIED)",
+    "1010.930(c)(5)(i)(B)": "conviction-only bar (PDF p.92)",
+    "1010.930(h)": "'No amnesty' — culpable-but-unconvicted WB may still report and remain eligible (PDF p.46/103)",
+    "1010.930(e)(3)(iii)(D)": "culpability among 'FinCEN SHALL consider' award-DECREASE factors (PDF p.100)",
+    "1010.930(c)(5)(i)(A)": "FinCEN ADDS Congress + SRO beyond statute (index line 79; PDF p.92)",
+    "1010.930(c)(5)(ii)": "FinCEN ADDS foreign officials, 'not statutorily required, foreign-relations rationale' (index line 83; PDF p.92)",
+    "1010.930(a)(12)": "WB eligibility extends to U.S. or non-U.S. natural persons",
+    "RFC_5": "PDF p.48 (index line 172): asks if conviction-only bar is 'too narrow' / should civil-liable WBs be barred / are culpability offsets enough"
+  },
+
+  "external_verifications": [
+    {"claim": "FinCEN culpable-WB bar is conviction-only: 1010.930(c)(5)(i)(B) + (h); RFC #5 asks if too narrow", "status": "confirmed", "source": "verified nprm_section_index.md"},
+    {"claim": "SEC treats culpability as a discretionary award-DECREASE factor, not a categorical bar", "status": "confirmed", "source": "17 CFR 240.21F-6(b)(1) via law.cornell.edu/cfr/text/17/240.21F-6 — listed under 'factors that may decrease the amount of an award'"},
+    {"claim": "SEC conviction bar (distinct from the decrease factor)", "status": "confirmed", "source": "15 U.S.C. 78u-6(c)(2)(B) ('convicted of a criminal violation related to the action') / Rule 21F-16. NOTE: do NOT cite 21F-6(b)(1) for the bar — that is the decrease factor."},
+    {"claim": "FCA reduces relator share for culpability rather than barring (bar only on conviction)", "status": "confirmed", "source": "31 U.S.C. 3730(d)(3) via law.cornell.edu/uscode/text/31/3730 — 'planned and initiated' => court MAY reduce share; 'convicted of criminal conduct arising from his or her role' => mandatory dismissal, no proceeds"},
+    {"claim": "Foreign-official / Congress / SRO exclusions are FinCEN additions beyond statute 5323(c)(2)", "status": "confirmed", "source": "31 U.S.C. 5323(c)(2)(A)-(C) via uscode.house.gov (official codifier) + law.cornell.edu/uscode/text/31/5323 — statute lists ONLY (A) regulatory/banking agency, Treasury/DOJ, or law-enforcement-agency personnel acting in normal duties; (B) convicted WBs; (C) format non-compliance. Does NOT list foreign officials, Congress, or SRO employees. A secondary synthesis claiming (c)(2)(A) includes Congress/SRO conflated FinCEN's RULE recitation with the STATUTE — refuted against primary text."},
+    {"claim": "'meaningful participation' categorical bar = DOJ CWAPP, NOT CFTC", "status": "confirmed", "source": "DOJ Corporate Whistleblower Awards Pilot Program guidance (justice.gov; corroborated Foley/MoFo/WilmerHale alerts; NPRM index fn 82-84): 'meaningfully participated' = 'directing, planning, initiating, or knowingly profiting from', narrow U.S.S.G. 3B1.2 least-culpable exception. CFTC 17 CFR 165.9(c)(1) treats culpability as a DECREASE factor, no meaningful-participation bar."}
+  ],
+
+  "comparator_ladder_lenient_to_harsh": [
+    {"program": "FinCEN (target)", "treatment": "conviction-only bar (c)(5)(i)(B); culpability = decrease factor (e)(3)(iii)(D); (h) no-amnesty"},
+    {"program": "SEC 21F", "treatment": "conviction bar at 15 U.S.C. 78u-6(c)(2)(B); culpability = discretionary decrease factor at 17 CFR 240.21F-6(b)(1)"},
+    {"program": "FCA", "treatment": "31 U.S.C. 3730(d)(3): 'planned and initiated' -> court MAY reduce share; conviction -> mandatory dismissal. reduce-don't-bar."},
+    {"program": "CFTC", "treatment": "17 CFR 165.9(c)(1): culpability = decrease factor; NO meaningful-participation bar"},
+    {"program": "DOJ CWAPP (harshest pole)", "treatment": "categorically EXCLUDES 'meaningful participation' (directing/planning/initiating/knowingly profiting), narrow least-culpable exception"}
+  ],
+
+  "claim_robustness": [
+    {"claim": "SEC has issued ZERO conviction/culpability categorical exclusions", "verdict": "holds"},
+    {"claim": "Culpability is a paid-population discount, not an eligibility gate (146 aw / 7 den; CFTC 1-on-awarded)", "verdict": "holds", "qualification": "the 21F-16 threshold exclusion (n=2/1162) is a non-categorical second mechanism; culpability is not ONLY a haircut"},
+    {"claim": "Foreign-official/Congress/SRO exclusions are FinCEN additions beyond 5323(c)(2)", "verdict": "holds"},
+    {"claim": "FinCEN conviction-only bar matches SEC 21F-6(b)(1)+FCA 3730(d)(3); meaningful-participation bar = DOJ CWAPP not CFTC", "verdict": "qualified", "qualification": "the SEC cite splits: 21F-6(b)(1)=decrease factor, 78u-6(c)(2)(B)=conviction bar; 21F-6(b)(1) alone does not state the bar"}
+  ],
+
+  "caveats": [
+    "DESCRIPTIVE not causal: 0/1,669 shows the bar is functionally unused, NOT that broadening would reduce tips (no counterfactual).",
+    "factor_culpability_present = 'culpability language present in factor section' (7-factor boilerplate footnote), NOT 'award reduced for culpability'. Do NOT claim '146 culpable awardees paid' — frame as 'routinely weighed while awarding'.",
+    "Non-redacted award_pct too sparse (~24/146 culpability awardees, mostly 30%) to prove a culpability-driven percentage haircut — rely on share-of-awardees (43% flagged AND paid), not a pct-delta.",
+    "Foreign-official leg = design/mechanism only; no WB-nationality field in DB. Anchored to NPRM text + covered-statute (IEEPA/TWEA/Kingpin) scope, not a DB count.",
+    "CFTC factor_culpability only 1/507 populated — treat CFTC '0 bars' as load-bearing corroborator, not the culpability share.",
+    "Statute (c)(2)(A) shorthand 'government personnel' is imprecise — cite the exact 'regulatory/banking agency, Treasury/DOJ, law enforcement agency personnel acting in normal duties' list."
+  ]
+}
